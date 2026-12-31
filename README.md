@@ -1,8 +1,14 @@
-# AetherPhysique — v1.0
+# AetherPhysique — v1.1 (PWA PC & Mobile)
 
-Application web d'apprentissage de la **Physique-Chimie** conforme au programme français, de la **Seconde jusqu'aux Classes Préparatoires (MPSI, PCSI, MP, PC, PSI)**, avec **schémas scientifiques SVG annotés** dans chaque cours et rendu **LaTeX (KaTeX)**.
+Application web installable (**PWA**) d'apprentissage de la **Physique-Chimie** conforme au programme français, de la **Seconde jusqu'aux Classes Préparatoires (MPSI, PCSI, MP, PC, PSI)**, avec **schémas scientifiques SVG annotés**, rendu **LaTeX (KaTeX)** et **mode hors-ligne**.
 
 🌐 **Version en ligne (GitHub Pages)** : https://kkawll.github.io/aether-physique/
+
+## Installer comme application (PC & Mobile)
+- **PC (Chrome / Edge)** : ouvre https://kkawll.github.io/aether-physique/ puis clique sur l'icône **Installer** dans la barre d'adresse (ou via **Paramètres ⚙ → Installer l'application**).
+- **Android (Chrome)** : ouvre le lien puis **Menu ⋮ → Installer l'application**.
+- **iPhone / iPad (Safari)** : ouvre le lien puis **Partager → Sur l'écran d'accueil**.
+- **Mode hors-ligne** : une fois ouverte une première fois, l'appli fonctionne même sans connexion internet grâce au Service Worker (`sw.js`).
 
 ## Fonctionnalités principales (v1.0)
 - **Programme complet (31 chapitres)** :

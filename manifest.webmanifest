@@ -1,0 +1,27 @@
+{
+  "name": "AetherPhysique — Lycée & Prépa",
+  "short_name": "AetherPhysique",
+  "description": "Application d'apprentissage de la Physique-Chimie (2nde → Prépa MPSI/PCSI/MP/PC/PSI) avec schémas SVG, KaTeX, révisions et mode hors-ligne.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060c18",
+  "theme_color": "#2563eb",
+  "lang": "fr",
+  "categories": ["education"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

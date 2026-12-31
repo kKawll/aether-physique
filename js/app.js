@@ -88,6 +88,9 @@
     exampleStepProgress: {},
     demoStepProgress: {},
     courseDemoOpen: {},
+    deferredInstallPrompt: null,
+    isInstalledPWA: window.matchMedia && window.matchMedia("(display-mode: standalone)").matches,
+    showInstallHint: false,
     lastFocusedInput: null,
     mobileSidebarOpen: false,
     settingsOpen: false,
@@ -298,10 +301,14 @@
   // Theme, Layout & Navigation Helpers
   // =========================================================================
   function applyTheme() {
+    const accent = window.AppState.settings.accentColor || "blue";
     document.documentElement.setAttribute("data-theme", window.AppState.settings.theme);
     document.documentElement.setAttribute("lang", window.AppState.settings.lang);
     document.documentElement.setAttribute("data-layout", window.AppState.settings.layout || "pc");
-    document.documentElement.setAttribute("data-accent", window.AppState.settings.accentColor || "blue");
+    document.documentElement.setAttribute("data-accent", accent);
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    const found = ACCENT_PALETTES.find((p) => p.key === accent);
+    if (metaTheme && found) metaTheme.setAttribute("content", found.swatch);
   }
 
   function setLayout(newLayout) {
@@ -2413,6 +2420,20 @@
         </div>
 
         <div class="setting-row">
+          <span class="setting-label">📲 ${window.t("settingInstall")}</span>
+          ${
+            UIState.isInstalledPWA
+              ? `<span class="badge badge-success">✓ ${window.t("installAppInstalled")}</span>`
+              : `<button class="btn btn-secondary btn-sm" id="install-pwa-btn">📲 ${window.t("installAppBtn")}</button>`
+          }
+        </div>
+        ${
+          UIState.showInstallHint && !UIState.isInstalledPWA
+            ? `<div class="tip-box" style="margin:6px 0 10px;font-size:0.82rem;">${window.t("installAppHint")}</div>`
+            : ""
+        }
+
+        <div class="setting-row">
           <span class="setting-label">${window.t("settingReset")}</span>
           <button class="btn btn-danger btn-sm" id="reset-progress-btn">${window.t("settingResetBtn")}</button>
         </div>
@@ -2517,6 +2538,27 @@
       });
     });
 
+    const installBtn = modal.querySelector("#install-pwa-btn");
+    if (installBtn) {
+      installBtn.addEventListener("click", async () => {
+        window.SoundFX.playPop();
+        if (UIState.deferredInstallPrompt) {
+          UIState.deferredInstallPrompt.prompt();
+          try {
+            const choice = await UIState.deferredInstallPrompt.userChoice;
+            if (choice && choice.outcome === "accepted") {
+              UIState.isInstalledPWA = true;
+            }
+          } catch (_) {}
+          UIState.deferredInstallPrompt = null;
+          renderSettingsModal();
+        } else {
+          UIState.showInstallHint = !UIState.showInstallHint;
+          renderSettingsModal();
+        }
+      });
+    }
+
     modal.querySelector("#reset-progress-btn").addEventListener("click", () => {
       if (window.confirm(window.t("settingResetConfirm"))) {
         const keepSettings = { ...window.AppState.settings };
@@ -2587,7 +2629,23 @@
   } else {
     setTimeout(boot, 0);
   }
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    UIState.deferredInstallPrompt = e;
+    if (UIState.settingsOpen) renderSettingsModal();
+  });
+
+  window.addEventListener("appinstalled", () => {
+    UIState.deferredInstallPrompt = null;
+    UIState.isInstalledPWA = true;
+    UIState.showInstallHint = false;
+    if (UIState.settingsOpen) renderSettingsModal();
+  });
+
   window.addEventListener("load", () => {
     renderAll();
+    if ("serviceWorker" in navigator && (window.location.protocol === "https:" || window.location.protocol === "http:")) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
   });
 })();
