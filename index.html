@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark" data-accent="blue" data-layout="pc">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>AetherPhysique — Physique-Chimie · Lycée & Prépa (2nde → MP/PC/PSI)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <!-- KaTeX for crisp LaTeX math & chemistry equations -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous" onload="window.onKatexReady && window.onKatexReady()"></script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="device-stage" class="device-stage">
+    <div id="app" class="app-shell">
+      <div class="phone-frame-bar" aria-hidden="true">
+        <span class="phone-notch"></span>
+      </div>
+
+      <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+      <aside id="sidebar" class="sidebar" aria-label="Navigation"></aside>
+
+      <div class="main-column">
+        <header id="topbar" class="topbar"></header>
+        <main id="main-view" class="main-view"></main>
+        <nav id="bottom-nav" class="bottom-nav" aria-label="Mobile Navigation"></nav>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings Modal -->
+  <div id="settings-modal" class="modal-overlay hidden" role="dialog" aria-modal="true"></div>
+
+  <!-- Rank-Up Cinematic Overlay -->
+  <div id="rankup-overlay" class="rankup-overlay hidden" role="dialog" aria-modal="true"></div>
+
+  <!-- Floating XP Toast -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Scripts (classic order so app works both via file:// and http://) -->
+  <script src="js/i18n.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/math-check.js"></script>
+  <script src="js/ranks.js"></script>
+  <script src="js/diagrams.js"></script>
+  <script src="js/curriculum/lycee-pc.js"></script>
+  <script src="js/curriculum/prepa-pc.js"></script>
+  <script src="js/curriculum/index.js"></script>
+  <script src="js/revision-pc.js"></script>
+  <script src="js/demonstrations-pc.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
