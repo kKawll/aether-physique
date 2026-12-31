@@ -647,23 +647,23 @@ window.CurriculumPCExt_Lycee = [
     chapter: {
       id: "1ere-pc-champs-fluides",
       title: {
-        fr: "Champs gravitationnel, électrostatique et statique des fluides",
-        en: "Gravitational/Electric Fields & Fluid Statics"
+        fr: "Champs gravitationnel et électrostatique",
+        en: "Gravitational & Electrostatic Fields"
       },
       subtitle: {
-        fr: "Loi de Coulomb, champs $\\vec{G}$ et $\\vec{E}$, pression $P = F/S$, loi de Mariotte et hydrostatique",
-        en: "Coulomb's law, fields $\\vec{G}$ & $\\vec{E}$, pressure $P = F/S$, Boyle-Mariotte & hydrostatics"
+        fr: "Loi de gravitation, loi de Coulomb, champs $\\vec{G}$ et $\\vec{E}$ et condensateur plan ($E = U/d$)",
+        en: "Newtonian gravity, Coulomb's law, fields $\\vec{G}$ & $\\vec{E}$ & parallel-plate capacitor"
       },
-      diagram: "archimede",
+      diagram: "gauss",
       sections: [
         {
           title: {
-            fr: "1. Interactions fondamentales, champs et statique des fluides",
-            en: "1. Fundamental Fields & Fluid Statics"
+            fr: "1. Interactions fondamentales et champs gravitationnel et électrostatique",
+            en: "1. Fundamental Gravitational & Electrostatic Fields"
           },
           content: {
-            fr: "**1. Champs gravitationnel et électrostatique :**\n- Une masse $M$ crée un champ gravitationnel $\\vec{G} = -G\\frac{M}{r^2}\\vec{u}_r$ (en $\\text{N}\\cdot\\text{kg}^{-1}$), et une masse $m$ subit $\\vec{F}_G = m\\,\\vec{G}$.\n- Une charge $q_A$ crée un champ électrostatique $\\vec{E} = k\\frac{q_A}{r^2}\\vec{u}_r$ (en $\\text{N}\\cdot\\text{C}^{-1}$ ou $\\text{V}\\cdot\\text{m}^{-1}$, $k \\approx 9{,}0 \\times 10^9\\text{ N}\\cdot\\text{m}^2\\cdot\\text{C}^{-2}$), et une charge $q$ subit $\\vec{F}_e = q\\,\\vec{E}$. Entre deux plaques planes parallèles (condensateur plan) distantes de $d$ sous tension $U$, le champ est **uniforme** : $E = \\frac{U}{d}$.\n\n**2. Statique des fluides au repos :**\n- **Force pressante :** $F = P \\cdot S$ (pression $P$ en pascals $\\text{Pa}$, $1\\text{ bar} = 10^5\\text{ Pa}$).\n- **Loi de Boyle-Mariotte (gaz à $T$ constante) :** $P \\cdot V = \\text{cte}$.\n- **Loi fondamentale de la statique des fluides (fluide incompressible de masse volumique $\\rho$) :**\n$$P_B - P_A = \\rho \\cdot g \\cdot (z_A - z_B) = \\rho \\cdot g \\cdot h.$$",
-            en: "**1. Fields:** Gravitational field $\\vec{F}_G = m\\vec{G}$ and electric field $\\vec{F}_e = q\\vec{E}$ (between parallel plates, $E = U/d$). **2. Fluid statics:** Pressure force $F = P S$; Boyle-Mariotte law $P V = \\text{const}$ at constant temperature; hydrostatic pressure $P(h) = P_0 + \\rho g h$."
+            fr: "**1. Champ gravitationnel $\\vec{G}$ :**\nUne masse $M$ crée en un point situé à la distance $r$ un champ gravitationnel $\\vec{G} = -G\\frac{M}{r^2}\\vec{u}_r$ (en $\\text{N}\\cdot\\text{kg}^{-1}$, $G = 6{,}67\\times 10^{-11}\\text{ SI}$). Une masse $m$ placée dans ce champ subit la force $\\vec{F}_G = m\\,\\vec{G}$ (à la surface terrestre, $\\vec{G} \\approx \\vec{g}$).\n\n**2. Champ électrostatique $\\vec{E}$ :**\nUne charge ponctuelle $q_A$ crée un champ électrostatique $\\vec{E} = k\\frac{q_A}{r^2}\\vec{u}_r$ (en $\\text{N}\\cdot\\text{C}^{-1}$ ou $\\text{V}\\cdot\\text{m}^{-1}$, $k \\approx 9{,}0 \\times 10^9\\text{ N}\\cdot\\text{m}^2\\cdot\\text{C}^{-2}$), et une charge $q$ subit la force de Coulomb $\\vec{F}_e = q\\,\\vec{E}$. Entre deux plaques planes parallèles (condensateur plan) distantes de $d$ sous tension $U$, le champ est **uniforme** : $E = \\frac{U}{d}$.",
+            en: "**1. Gravitational field:** $\\vec{G} = -G(M/r^2)\\vec{u}_r$, force $\\vec{F}_G = m\\vec{G}$. **2. Electrostatic field:** $\\vec{E} = k(q_A/r^2)\\vec{u}_r$, force $\\vec{F}_e = q\\vec{E}$; between parallel plates, uniform field $E = U/d$."
           },
           tip: {
             fr: "Dans l'eau ($\\rho = 1000\\text{ kg}\\cdot\\text{m}^{-3}$, $g \\approx 10\\text{ m}\\cdot\\text{s}^{-2}$), la pression augmente de **$1\\text{ bar}$ ($10^5\\text{ Pa}$) tous les $10\\text{ m}$** de profondeur ! C'est un repère ultra-pratique pour vérifier tes calculs de plongée.",
@@ -957,23 +957,23 @@ window.CurriculumPCExt_Lycee = [
     chapter: {
       id: "term-pc-piles-equilibres",
       title: {
-        fr: "Équilibres chimiques, piles et électrolyse",
-        en: "Chemical Equilibria, Galvanic Cells & Electrolysis"
+        fr: "Équilibres chimiques ($Q_r, K$) et piles électrochimiques",
+        en: "Chemical Equilibria ($Q_r, K$) & Galvanic Cells"
       },
       subtitle: {
-        fr: "Quotient de réaction $Q_r$, constante $K(T)$, critère d'évolution spontanée, pile Daniell et Faraday",
-        en: "Reaction quotient $Q_r$, equilibrium constant $K(T)$, Daniell cell & Faraday's law"
+        fr: "Quotient de réaction $Q_r$, constante $K(T)$, critère d'évolution spontanée, pile Daniell et capacité $Q_{\\max}$",
+        en: "Reaction quotient $Q_r$, equilibrium constant $K(T)$, spontaneous evolution & Daniell cell"
       },
       diagram: "pile-daniell",
       sections: [
         {
           title: {
-            fr: "1. Quotient de réaction, piles électrochimiques et électrolyse",
-            en: "1. Reaction Quotient, Galvanic Cells & Electrolysis"
+            fr: "1. Quotient de réaction, critère d'évolution spontanée et piles",
+            en: "1. Reaction Quotient, Spontaneous Evolution & Galvanic Cells"
           },
           content: {
-            fr: "**1. Quotient de réaction $Q_r$ et critère d'évolution spontanée :**\nPour $a\\,\\text{A}_{(aq)} + b\\,\\text{B}_{(aq)} \\rightleftharpoons c\\,\\text{C}_{(aq)} + d\\,\\text{D}_{(aq)}$, on définit (avec $c^\\circ = 1\\text{ mol}\\cdot\\text{L}^{-1}$, les solides et le solvant eau ayant une activité égale à $1$) :\n$$Q_r = \\frac{([\\text{C}]/c^\\circ)^c \\cdot ([\\text{D}]/c^\\circ)^d}{([\\text{A}]/c^\\circ)^a \\cdot ([\\text{B}]/c^\\circ)^b}.$$\nÀ l'équilibre, $Q_{r,\\text{éq}} = K(T)$. Si $Q_{r,i} < K$, le système évolue spontanément dans le **sens direct** ; si $Q_{r,i} > K$, dans le **sens inverse**.\n\n**2. Piles (évolution spontanée) et électrolyse (évolution forcée) :**\nDans toute cellule électrochimique :\n- **Anode** = siège de l'**oxydation** (perte d'$e^-$ ; pôle $-$ d'une pile, pôle $+$ d'un électrolyseur).\n- **Cathode** = siège de la **réduction** (gain d'$e^-$ ; pôle $+$ d'une pile, pôle $-$ d'un électrolyseur).\nExemple (pile Daniell $\\text{Zn}/\\text{Cu}$) : $\\text{Zn}_{(s)} + \\text{Cu}^{2+}_{(aq)} \\rightarrow \\text{Zn}^{2+}_{(aq)} + \\text{Cu}_{(s)}$.\n\n**3. Quantité d'électricité et constante de Faraday :**\n$$Q = I \\cdot \\Delta t = n(e^-) \\cdot F \\quad \\text{avec } F = N_A \\cdot e \\approx 96\\,500\\text{ C}\\cdot\\text{mol}^{-1}.$$",
-            en: "**1. Reaction quotient:** $Q_r$ uses aqueous concentrations divided by $c^\\circ = 1\\text{ mol/L}$ (solids & water $= 1$). Spontaneous evolution goes forward if $Q_{r,i} < K(T)$, backward if $Q_{r,i} > K(T)$. **2. Cells & electrolysis:** Oxidation always occurs at the **anode**, reduction at the **cathode**. **3. Faraday's law:** $Q = I\\Delta t = n(e^-) F$ with $F \\approx 96\\,500\\text{ C/mol}$."
+            fr: "**1. Quotient de réaction $Q_r$ et critère d'évolution spontanée :**\nPour $a\\,\\text{A}_{(aq)} + b\\,\\text{B}_{(aq)} \\rightleftharpoons c\\,\\text{C}_{(aq)} + d\\,\\text{D}_{(aq)}$, on définit (avec $c^\\circ = 1\\text{ mol}\\cdot\\text{L}^{-1}$, les solides et le solvant eau ayant une activité égale à $1$) :\n$$Q_r = \\frac{([\\text{C}]/c^\\circ)^c \\cdot ([\\text{D}]/c^\\circ)^d}{([\\text{A}]/c^\\circ)^a \\cdot ([\\text{B}]/c^\\circ)^b}.$$\nÀ l'équilibre, $Q_{r,\\text{éq}} = K(T)$. Si $Q_{r,i} < K$, le système évolue spontanément dans le **sens direct** ; si $Q_{r,i} > K$, dans le **sens inverse**.\n\n**2. Piles électrochimiques (évolution spontanée) :**\nUne pile convertit de l'énergie chimique en énergie électrique par transfert spontané d'électrons entre deux demi-piles reliées par un pont salin :\n- **Anode (pôle $-$)** = siège de l'**oxydation** (perte d'$e^-$).\n- **Cathode (pôle $+$)** = siège de la **réduction** (gain d'$e^-$).\nExemple (pile Daniell $\\text{Zn}/\\text{Cu}$) : $\\text{Zn}_{(s)} + \\text{Cu}^{2+}_{(aq)} \\rightarrow \\text{Zn}^{2+}_{(aq)} + \\text{Cu}_{(s)}$. Capacité électrique maximale : $Q_{\\max} = n_{\\max}(e^-) \\cdot F$ ($F \\approx 96\\,500\\text{ C}\\cdot\\text{mol}^{-1}$).",
+            en: "**1. Reaction quotient:** $Q_r$ uses aqueous concentrations divided by $c^\\circ = 1\\text{ mol/L}$ (solids & water $= 1$). Spontaneous evolution proceeds forward if $Q_{r,i} < K(T)$. **2. Galvanic cells:** Oxidation at the negative anode, reduction at the positive cathode, max capacity $Q_{\\max} = n_{\\max}(e^-) F$."
           },
           tip: {
             fr: "Retiens le moyen mnémotechnique absolu : **Anode = Oxydation** (deux voyelles) et **Cathode = Réduction** (deux consonnes) — valable aussi bien pour une **pile** que pour un **électrolyseur** !",
@@ -1117,23 +1117,23 @@ window.CurriculumPCExt_Lycee = [
     chapter: {
       id: "term-pc-orga-photon",
       title: {
-        fr: "Synthèse organique, effet photoélectrique et lunette astronomique",
-        en: "Organic Synthesis, Photoelectric Effect & Telescope"
+        fr: "Effet photoélectrique et modèle du photon",
+        en: "Photoelectric Effect & Photon Model"
       },
       subtitle: {
-        fr: "Synthèse multi-étapes, photon $E = h\\nu$, travail d'extraction $W_0$ et grossissement $G = f'_1 / f'_2$",
-        en: "Multi-step synthesis, photon energy $E = h\\nu$, work function $W_0$ & telescope magnification"
+        fr: "Quantum d'énergie $E = h\\nu$, fréquence seuil $\\nu_0 = W_0 / h$, relation d'Einstein $E_{c,\\max} = h\\nu - W_0$ et cellules photovoltaïques",
+        en: "Photon energy $E = h\\nu$, threshold frequency $\\nu_0 = W_0/h$, Einstein's relation & solar cells"
       },
       diagram: "photoelectrique",
       sections: [
         {
           title: {
-            fr: "1. Photon, effet photoélectrique, lunette afocale et synthèse organique",
-            en: "1. Photoelectric Effect, Afocal Telescope & Multi-step Synthesis"
+            fr: "1. Modèle particulaire de la lumière et effet photoélectrique",
+            en: "1. Photon Model & Photoelectric Effect"
           },
           content: {
-            fr: "**1. Modèle du photon et effet photoélectrique :**\nUn rayonnement de fréquence $\\nu$ (longueur d'onde $\\lambda = c/\\nu$) est constitué de photons d'énergie :\n$$E = h\\nu = \\frac{h\\,c}{\\lambda} \\quad (h = 6{,}63\\times 10^{-34}\\text{ J}\\cdot\\text{s},\\; 1\\text{ eV} = 1{,}60\\times 10^{-19}\\text{ J}).$$\nL'extraction d'un électron d'un métal de travail d'extraction $W_0$ n'a lieu que si $E \\ge W_0$ (soit $\\nu \\ge \\nu_0 = W_0/h$). L'énergie cinétique maximale de l'électron émis vaut :\n$$E_{c,\\max} = h\\nu - W_0.$$\n\n**2. Lunette astronomique afocale :**\nAssociation d'un **objectif** convergent ($f'_1$ grande) et d'un **oculaire** convergent ($f'_2$ petite) tels que $F'_1$ et $F_2$ soient confondus (distance entre lentilles $L = f'_1 + f'_2$). Un objet à l'infini donne une image finale à l'infini avec un **grossissement** :\n$$G = \\frac{\\theta'}{\\theta} = \\frac{f'_1}{f'_2}.$$\n\n**3. Synthèse organique multi-étapes et chimie verte :**\nPour optimiser une synthèse (polymères, esters, amides), on utilise un excès d'un réactif, un catalyseur, un montage Dean-Stark (élimination d'eau) ou la protection de groupe. Le rendement global d'une synthèse en $n$ étapes est le **produit des rendements** : $\\eta_{\\text{global}} = \\eta_1 \\times \\eta_2 \\times \\dots \\times \\eta_n$.",
-            en: "**1. Photoelectric effect:** Photon energy $E = h\\nu = hc/\\lambda$. Electron emission requires $h\\nu \\ge W_0$, giving $E_{c,\\max} = h\\nu - W_0$. **2. Afocal telescope:** Objective ($f'_1$) and eyepiece ($f'_2$) separated by $f'_1 + f'_2$ give angular magnification $G = f'_1 / f'_2$. **3. Multi-step synthesis:** Overall yield is the product $\\eta_{\\text{tot}} = \\eta_1 \\cdot \\eta_2 \\cdots \\eta_n$."
+            fr: "**1. Énergie d'un photon :**\nUn rayonnement électromagnétique de fréquence $\\nu$ (longueur d'onde $\\lambda = c/\\nu$) est constitué de quanta appelés **photons** d'énergie :\n$$E = h\\nu = \\frac{h\\,c}{\\lambda} \\quad (h = 6{,}63\\times 10^{-34}\\text{ J}\\cdot\\text{s},\\; 1\\text{ eV} = 1{,}60\\times 10^{-19}\\text{ J}).$$\n\n**2. Effet photoélectrique et relation d'Einstein :**\nL'extraction d'un électron d'un métal de **travail d'extraction** $W_0$ n'a lieu que si l'énergie du photon dépasse le seuil : $E \\ge W_0$ (soit $\\nu \\ge \\nu_0 = W_0/h$ ou $\\lambda \\le \\lambda_0 = hc/W_0$). Au-delà du seuil, l'énergie cinétique maximale de l'électron émis vérifie :\n$$E_{c,\\max} = h\\nu - W_0.$$\nL'intensité lumineuse (nombre de photons par seconde) fait varier le courant photoélectrique mais ne change jamais le seuil $\\nu_0$.",
+            en: "**1. Photon energy:** $E = h\\nu = hc/\\lambda$. **2. Photoelectric effect:** Electron emission requires $h\\nu \\ge W_0$ ($\\nu \\ge \\nu_0 = W_0/h$), yielding maximum kinetic energy $E_{c,\\max} = h\\nu - W_0$."
           },
           tip: {
             fr: "Dans l'effet photoélectrique, augmenter l'intensité lumineuse (sans changer $\\nu$) augmente le **nombre** d'électrons émis, mais ne change jamais $E_{c,\\max}$ ! Et pour une synthèse en $2$ étapes à $80\\%$ chacune, le rendement global vaut $0{,}8 \\times 0{,}8 = 64\\%$ (jamais la moyenne).",

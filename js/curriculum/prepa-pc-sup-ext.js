@@ -469,23 +469,23 @@ window.CurriculumPCExt_PrepaSup = [
     chapter: {
       id: "mpsi-pc-meca-lorentz",
       title: {
-        fr: "Cinématique, dynamique newtonienne, force de Lorentz et énergie",
-        en: "Kinematics, Newtonian Dynamics, Lorentz Force & Energy"
+        fr: "Cinématique, dynamique newtonienne et théorèmes énergétiques",
+        en: "Kinematics, Newtonian Dynamics & Energy Theorems"
       },
       subtitle: {
-        fr: "Repères polaire/cylindrique, PFD, puissance, énergie mécanique et mouvement cyclotron $R = mv/(|q|B)$",
-        en: "Polar/cylindrical coordinates, 2nd law, energy theorems & cyclotron motion $R = mv/(|q|B)$"
+        fr: "Repères polaire/cylindrique, lois de Newton, puissance, travail, énergie mécanique et équilibres",
+        en: "Polar/cylindrical coordinates, Newton's laws, power, work & mechanical energy"
       },
-      diagram: "lorentz",
+      diagram: "parabole",
       sections: [
         {
           title: {
-            fr: "1. Cinématique polaire, théorèmes énergétiques et force de Lorentz",
-            en: "1. Polar Kinematics, Energy Theorems & Lorentz Force"
+            fr: "1. Cinématique polaire, dynamique newtonienne et théorèmes énergétiques",
+            en: "1. Polar Kinematics, Newtonian Dynamics & Energy Theorems"
           },
           content: {
-            fr: "**1. Cinématique en coordonnées polaires $(r, \\theta)$ :**\n$$\\vec{v} = \\dot{r}\\vec{u}_r + r\\dot{\\theta}\\vec{u}_\\theta \\quad ; \\quad \\vec{a} = (\\ddot{r} - r\\dot{\\theta}^2)\\vec{u}_r + (r\\ddot{\\theta} + 2\\dot{r}\\dot{\\theta})\\vec{u}_\\theta.$$\nPour un mouvement circulaire uniforme de rayon $R$, $v = R\\omega$ et $\\vec{a} = -\\frac{v^2}{R}\\vec{u}_r$ (centripète).\n\n**2. Puissance et énergie :**\nThéorème de la puissance cinétique : $\\frac{dE_c}{dt} = \\sum \\vec{F}\\cdot\\vec{v}$. Pour une force conservative ($\\vec{F} = -\\overrightarrow{\\text{grad}}\\,E_p$), l'énergie mécanique $E_m = E_c + E_p$ se conserve ($\\frac{dE_m}{dt} = \\mathcal{P}_{\\text{nc}}$).\n\n**3. Particule chargée dans un champ électromagnétique (force de Lorentz) :**\n$$\\vec{F} = q(\\vec{E} + \\vec{v} \\wedge \\vec{B}).$$\n- La force magnétique $q\\vec{v}\\wedge\\vec{B}$ est orthogonale à $\\vec{v}$, donc **sa puissance est toujours nulle** : dans un champ $\\vec{B}$ uniforme seul, la norme $v$ reste constante !\n- Si $\\vec{v}_0 \\perp \\vec{B}$ uniforme, le mouvement est **circulaire uniforme** de **rayon cyclotron** $R = \\frac{mv}{|q|B}$ et de **pulsation cyclotron** $\\omega_c = \\frac{|q|B}{m}$.",
-            en: "**1. Polar kinematics:** $\\vec{v} = \\dot{r}\\vec{u}_r + r\\dot{\\theta}\\vec{u}_\\theta$, $\\vec{a} = (\\ddot{r}-r\\dot{\\theta}^2)\\vec{u}_r + (r\\ddot{\\theta}+2\\dot{r}\\dot{\\theta})\\vec{u}_\\theta$. **2. Energy:** $dE_c/dt = \\sum \\vec{F}\\cdot\\vec{v}$; $dE_m/dt = \\mathcal{P}_{\\text{nc}}$. **3. Lorentz force:** $\\vec{F} = q(\\vec{E} + \\vec{v}\\wedge\\vec{B})$. Magnetic work is identically zero; for $\\vec{v}_0 \\perp \\vec{B}$, circular orbit with $R = mv/(|q|B)$ and $\\omega_c = |q|B/m$."
+            fr: "**1. Cinématique en coordonnées polaires $(r, \\theta)$ :**\n$$\\vec{v} = \\dot{r}\\vec{u}_r + r\\dot{\\theta}\\vec{u}_\\theta \\quad ; \\quad \\vec{a} = (\\ddot{r} - r\\dot{\\theta}^2)\\vec{u}_r + (r\\ddot{\\theta} + 2\\dot{r}\\dot{\\theta})\\vec{u}_\\theta.$$\nPour un mouvement circulaire uniforme de rayon $R$, $v = R\\omega$ et $\\vec{a} = -\\frac{v^2}{R}\\vec{u}_r$ (centripète).\n\n**2. Lois de Newton, puissance et énergie :**\nPrincipe fondamental de la dynamique : $m\\vec{a} = \\sum \\vec{F}_{\\text{ext}}$. Théorème de la puissance cinétique : $\\frac{dE_c}{dt} = \\sum \\vec{F}\\cdot\\vec{v}$. Pour des forces conservatives ($\\vec{F} = -\\overrightarrow{\\text{grad}}\\,E_p$), l'énergie mécanique $E_m = E_c + E_p$ vérifie $\\frac{dE_m}{dt} = \\mathcal{P}_{\\text{nc}}$, et un équilibre $E_p'(x_0) = 0$ est stable si $E_p''(x_0) > 0$.",
+            en: "**1. Polar kinematics:** $\\vec{v} = \\dot{r}\\vec{u}_r + r\\dot{\\theta}\\vec{u}_\\theta$, $\\vec{a} = (\\ddot{r}-r\\dot{\\theta}^2)\\vec{u}_r + (r\\ddot{\\theta}+2\\dot{r}\\dot{\\theta})\\vec{u}_\\theta$. **2. Dynamics & energy:** $m\\vec{a} = \\sum \\vec{F}$, $dE_c/dt = \\sum \\vec{F}\\cdot\\vec{v}$, $dE_m/dt = \\mathcal{P}_{\\text{nc}}$, stable equilibrium at local minimum of $E_p$."
           },
           tip: {
             fr: "La pulsation cyclotron $\\omega_c = \\frac{|q|B}{m}$ est **indépendante de la vitesse $v$** (principe de l'accélérateur cyclotron) ! Et retiens que le champ magnétique **dévie** la trajectoire mais ne **fait jamais varier l'énergie cinétique**.",
@@ -1085,23 +1085,23 @@ window.CurriculumPCExt_PrepaSup = [
     chapter: {
       id: "pcsi-pc-meca",
       title: {
-        fr: "Mécanique du point, solide en rotation, force centrale et Lorentz",
-        en: "Point Mechanics, Rigid-Body Rotation, Central Force & Lorentz"
+        fr: "Cinématique, dynamique du point et théorèmes énergétiques",
+        en: "Point Kinematics, Newtonian Dynamics & Energy Theorems"
       },
       subtitle: {
-        fr: "PFD, TMC, moment d'inertie $J_\\Delta$, énergie $E_c = \\frac{1}{2}J_\\Delta\\omega^2$, Kepler et force de Lorentz",
-        en: "Newton's laws, torque & moment of inertia $J_\\Delta$, rotational kinetic energy, Kepler & Lorentz"
+        fr: "Repères polaire/cylindrique, lois de Newton, puissance, travail, énergie mécanique et puits de potentiel",
+        en: "Polar/cylindrical kinematics, Newton's laws, work, power & potential energy wells"
       },
-      diagram: "lorentz",
+      diagram: "parabole",
       sections: [
         {
           title: {
-            fr: "1. Dynamique du solide en rotation, force centrale et particule chargée",
-            en: "1. Rigid-Body Rotation, Central Forces & Charged Particles"
+            fr: "1. Cinématique, principe fondamental de la dynamique et énergie mécanique",
+            en: "1. Kinematics, Newton's 2nd Law & Mechanical Energy"
           },
           content: {
-            fr: "**1. Solide en rotation autour d'un axe fixe $\\Delta$ :**\n- Moment cinétique scalaire : $L_\\Delta = J_\\Delta \\dot{\\theta}$, où $J_\\Delta = \\sum m_i r_i^2$ est le **moment d'inertie** (disque/cylindre plein : $J_\\Delta = \\frac{1}{2}MR^2$ ; cerceau : $MR^2$ ; tige autour de son centre : $\\frac{1}{12}ML^2$).\n- **Théorème du moment cinétique scalaire :** $J_\\Delta \\ddot{\\theta} = \\sum \\mathcal{M}_\\Delta(\\vec{F}_{\\text{ext}})$.\n- **Énergie cinétique de rotation :** $E_c = \\frac{1}{2}J_\\Delta \\omega^2$ et puissance d'un couple $\\mathcal{P} = \\Gamma\\,\\omega$.\n\n**2. Forces centrales conservatives et lois de Kepler :**\nConservation de $\\vec{L}_O \\implies$ mouvement plan et loi des aires $r^2\\dot{\\theta} = C$. Pour un satellite en orbite circulaire de rayon $r$ autour de $M$ : $v = \\sqrt{\\frac{GM}{r}}$ et $\\frac{T^2}{r^3} = \\frac{4\\pi^2}{GM}$. Vitesse de libération depuis $R$ : $v_{\\text{lib}} = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2}\\,v_{\\text{circ}}$.\n\n**3. Force de Lorentz :**\n$\\vec{F} = q(\\vec{E} + \\vec{v}\\wedge\\vec{B})$. Dans $\\vec{B}$ uniforme avec $\\vec{v}_0 \\perp \\vec{B}$ : mouvement circulaire uniforme de rayon $R = \\frac{mv}{|q|B}$ et période $T_c = \\frac{2\\pi m}{|q|B}$.",
-            en: "**1. Fixed-axis rotation:** $L_\\Delta = J_\\Delta\\omega$, $J_\\Delta\\ddot{\\theta} = \\sum \\mathcal{M}_\\Delta$, $E_c = \\frac{1}{2}J_\\Delta\\omega^2$, $\\mathcal{P} = \\Gamma\\omega$. **2. Central force & Kepler:** $r^2\\dot{\\theta} = C$, circular orbit $v = \\sqrt{GM/r}$, escape speed $v_{\\text{esc}} = \\sqrt{2GM/R}$. **3. Lorentz force:** $R = mv/(|q|B)$, $T_c = 2\\pi m / (|q|B)$."
+            fr: "**1. Cinématique et dynamique du point matériel :**\nEn coordonnées polaires $(r, \\theta)$ : $\\vec{v} = \\dot{r}\\vec{u}_r + r\\dot{\\theta}\\vec{u}_\\theta$ et $\\vec{a} = (\\ddot{r} - r\\dot{\\theta}^2)\\vec{u}_r + (r\\ddot{\\theta} + 2\\dot{r}\\dot{\\theta})\\vec{u}_\\theta$. Dans un référentiel galiléen, le PFD s'écrit $m\\vec{a} = \\sum \\vec{F}_{\\text{ext}}$ (poids, réaction de support, tension de ressort $-k(\\ell - \\ell_0)\\vec{u}$, frottement fluide $-\\alpha\\vec{v}$).\n\n**2. Approche énergétique :**\n- **Théorème de l'énergie cinétique** : $\\Delta E_c = \\sum W(\\vec{F}_{\\text{ext}})$ et $\\frac{dE_c}{dt} = \\sum \\mathcal{P}(\\vec{F}_{\\text{ext}})$.\n- **Énergie mécanique** $E_m = E_c + E_p$ : $\\frac{dE_m}{dt} = \\mathcal{P}_{\\text{nc}}$. Un équilibre $E_p'(x_0) = 0$ est **stable** si $E_p''(x_0) > 0$.",
+            en: "**1. Point kinematics & dynamics:** Polar velocity/acceleration, Newton's 2nd law $m\\vec{a} = \\sum \\vec{F}$. **2. Energy approach:** $\\Delta E_c = \\sum W$, $dE_m/dt = \\mathcal{P}_{\\text{nc}}$, stability condition $E_p''(x_0) > 0$."
           },
           tip: {
             fr: "Retiens l'analogie parfaite translation $\\leftrightarrow$ rotation : $m \\leftrightarrow J_\\Delta$, $v \\leftrightarrow \\omega$, $F \\leftrightarrow \\Gamma$, $E_c = \\frac{1}{2}mv^2 \\leftrightarrow \\frac{1}{2}J_\\Delta\\omega^2$, $\\mathcal{P} = F v \\leftrightarrow \\Gamma\\omega$ !",
@@ -1238,23 +1238,23 @@ window.CurriculumPCExt_PrepaSup = [
     chapter: {
       id: "pcsi-pc-thermo-phys",
       title: {
-        fr: "Thermodynamique physique : gaz parfaits, changements d'état, entropie et Carnot",
-        en: "Physical Thermodynamics: Ideal Gases, Phase Changes, Entropy & Carnot"
+        fr: "1er et 2ème principes de la thermodynamique et machines (Carnot)",
+        en: "1st & 2nd Laws of Thermodynamics & Heat Engines (Carnot)"
       },
       subtitle: {
-        fr: "1er et 2nd principes, Laplace $PV^\\gamma = \\text{cte}$, titre en vapeur $x_v$, bilans d'entropie et rendement de Carnot",
-        en: "1st & 2nd laws, adiabatic Laplace law, vapor quality $x_v$, entropy balance & Carnot efficiency"
+        fr: "Gaz parfait, Mayer, loi de Laplace $PV^\\gamma = \\text{cte}$, bilans d'entropie et rendement de Carnot",
+        en: "Ideal gas, Mayer's relation, Laplace adiabatic law, entropy balance & Carnot efficiency"
       },
       diagram: "carnot",
       sections: [
         {
           title: {
-            fr: "1. Principes de la thermodynamique, changements d'état et machines thermiques",
-            en: "1. Laws of Thermodynamics, Phase Changes & Heat Engines"
+            fr: "1. Gaz parfait, 1er et 2ème principes et machines thermiques dithermes",
+            en: "1. Ideal Gas, 1st & 2nd Laws & Thermal Machines"
           },
           content: {
-            fr: "**1. Gaz parfait et 1er principe :**\n$PV = nRT$, énergie interne $U$ et enthalpie $H = U + PV$ ne dépendent que de $T$ (1ère et 2e lois de Joule) :\n$$\\Delta U = C_V \\Delta T \\quad ; \\quad \\Delta H = C_P \\Delta T \\quad ; \\quad C_P - C_V = nR \\quad ; \\quad \\gamma = \\frac{C_P}{C_V}.$$\n- **Gaz monoatomique :** $C_V = \\frac{3}{2}nR$, $\\gamma = \\frac{5}{3}$ ; **diatomique :** $C_V = \\frac{5}{2}nR$, $\\gamma = \\frac{7}{5} = 1{,}4$.\n- **Adiabatique réversible (loi de Laplace) :** $PV^\\gamma = \\text{cte}$, $TV^{\\gamma-1} = \\text{cte}$.\n\n**2. Changements d'état du corps pur (palier liquide-vapeur) :**\nPour un mélange diphasé de titre massique en vapeur $x_v = \\frac{m_v}{m_{\\text{tot}}}$ : $h = (1-x_v)h_\\ell + x_v h_v = h_\\ell + x_v \\Delta_{\\text{vap}}h$, et lors d'une vaporisation réversible à $T_{\\text{éb}}$ : $\\Delta_{\\text{vap}} s = \\frac{\\Delta_{\\text{vap}} h}{T_{\\text{éb}}}$.\n\n**3. Second principe et théorème de Carnot :**\n$\\Delta S = S_{\\text{éch}} + S_{\\text{créée}}$ avec $S_{\\text{créée}} \\ge 0$. Pour un moteur ditherme ($T_C > T_F$), le rendement maximal (réversible de Carnot) vaut :\n$$\\eta_C = 1 - \\frac{T_F}{T_C} \\quad (T_F, T_C \\text{ impérativement en kelvins } \\text{K}).$$",
-            en: "**1. Ideal gas & 1st law:** $PV = nRT$, $\\Delta U = C_V\\Delta T$, $\\Delta H = C_P\\Delta T$, Mayer $C_P - C_V = nR$. Reversible adiabatic: $PV^\\gamma = \\text{const}$. **2. Phase change:** $h = h_\\ell + x_v \\Delta_{\\text{vap}}h$, $\\Delta_{\\text{vap}}s = \\Delta_{\\text{vap}}h / T$. **3. 2nd law & Carnot:** $\\Delta S = S_{\\text{exch}} + S_{\\text{gen}}$ ($S_{\\text{gen}} \\ge 0$), max engine efficiency $\\eta_C = 1 - T_F/T_C$ (in kelvins)."
+            fr: "**1. Gaz parfait et 1er principe :**\n$PV = nRT$, énergie interne $U$ et enthalpie $H = U + PV$ ne dépendent que de $T$ (1ère et 2e lois de Joule) :\n$$\\Delta U = C_V \\Delta T \\quad ; \\quad \\Delta H = C_P \\Delta T \\quad ; \\quad C_P - C_V = nR \\quad ; \\quad \\gamma = \\frac{C_P}{C_V}.$$\n- **Gaz monoatomique :** $C_V = \\frac{3}{2}nR$, $\\gamma = \\frac{5}{3}$ ; **diatomique :** $C_V = \\frac{5}{2}nR$, $\\gamma = \\frac{7}{5} = 1{,}4$.\n- **Adiabatique réversible (loi de Laplace) :** $PV^\\gamma = \\text{cte}$, $TV^{\\gamma-1} = \\text{cte}$.\n\n**2. Second principe et théorème de Carnot :**\n$\\Delta S = S_{\\text{éch}} + S_{\\text{créée}}$ avec $S_{\\text{créée}} \\ge 0$. Pour un moteur ditherme ($T_C > T_F$), le rendement maximal (réversible de Carnot) vaut :\n$$\\eta_C = 1 - \\frac{T_F}{T_C} \\quad (T_F, T_C \\text{ impérativement en kelvins } \\text{K}).$$",
+            en: "**1. Ideal gas & 1st law:** $PV = nRT$, $\\Delta U = C_V\\Delta T$, $\\Delta H = C_P\\Delta T$, Mayer $C_P - C_V = nR$. Reversible adiabatic: $PV^\\gamma = \\text{const}$. **2. 2nd law & Carnot:** $\\Delta S = S_{\\text{exch}} + S_{\\text{gen}}$ ($S_{\\text{gen}} \\ge 0$), max engine efficiency $\\eta_C = 1 - T_F/T_C$ (in kelvins)."
           },
           tip: {
             fr: "Convertis **toujours** les températures en **kelvins** ($T(\\text{K}) = \\theta(^\\circ\\text{C}) + 273$) avant tout calcul de rendement de Carnot, d'entropie ou de loi de Laplace ! Ne laisse jamais de $^\\circ\\text{C}$ dans un rapport $T_F / T_C$.",
@@ -1391,23 +1391,23 @@ window.CurriculumPCExt_PrepaSup = [
     chapter: {
       id: "pcsi-pc-chimie-struct-cin",
       title: {
-        fr: "Chimie PCSI : architecture (Lewis/VSEPR), cinétique (AEQS) et solutions aqueuses",
-        en: "PCSI Chemistry: Molecular Geometry (VSEPR), Kinetics (QSSA) & Aqueous Solutions"
+        fr: "Architecture de la matière : Lewis, VSEPR, mésomérie et polarité",
+        en: "Molecular Architecture: Lewis, VSEPR, Resonance & Polarity"
       },
       subtitle: {
-        fr: "Type $\\text{AX}_p\\text{E}_q$, mésomérie, ordres cinétiques 0/1/2, AEQS, acide-base, $K_s$ et Nernst",
-        en: "VSEPR $\\text{AX}_p\\text{E}_q$, resonance, reaction orders 0/1/2, QSSA, acid-base, $K_s$ & Nernst"
+        fr: "Règle de l'octet, charges formelles, géométrie VSEPR $\\text{AX}_p\\text{E}_q$, mésomérie et interactions intermoléculaires",
+        en: "Octet rule, formal charges, VSEPR $\\text{AX}_p\\text{E}_q$, resonance & intermolecular forces"
       },
       diagram: "vsepr",
       sections: [
         {
           title: {
-            fr: "1. Architecture moléculaire VSEPR, cinétique formelle et équilibres en solution",
-            en: "1. VSEPR Geometry, Formal Kinetics & Solution Equilibria"
+            fr: "1. Schémas de Lewis, géométrie VSEPR, mésomérie et polarité",
+            en: "1. Lewis Structures, VSEPR Geometry, Resonance & Polarity"
           },
           content: {
-            fr: "**1. Architecture moléculaire (Lewis & VSEPR $\\text{AX}_p\\text{E}_q$) :**\nAutour de l'atome central $\\text{A}$ entouré de $p$ voisins $\\text{X}$ et $q$ doublets non liants $\\text{E}$, le nombre stérique $p + q$ fixe la figure de répulsion :\n- $p+q = 2$ : **linéaire** ($\\text{AX}_2$, $180^\\circ$, ex. $\\text{CO}_2$).\n- $p+q = 3$ : **trigonale plane** ($\\text{AX}_3$, $120^\\circ$, ex. $\\text{BF}_3$) ou coudée ($\\text{AX}_2\\text{E}_1$).\n- $p+q = 4$ : **tétraédrique** ($\\text{AX}_4$, $109{,}5^\\circ$), pyramidale ($\\text{AX}_3\\text{E}_1$, $\\text{NH}_3$), coudée ($\\text{AX}_2\\text{E}_2$, $\\text{H}_2\\text{O}$).\n\n**2. Cinétique formelle et mécanismes (AEQS) :**\nPour un réactif $\\text{A}$ seul ($v = k[\\text{A}]^\\alpha$) :\n- **Ordre 0 :** $[\\text{A}] = [\\text{A}]_0 - kt$, $t_{1/2} = \\frac{[\\text{A}]_0}{2k}$.\n- **Ordre 1 :** $[\\text{A}] = [\\text{A}]_0 e^{-kt}$, $t_{1/2} = \\frac{\\ln 2}{k}$ (indépendant de $[\\text{A}]_0$ !).\n- **Ordre 2 :** $\\frac{1}{[\\text{A}]} - \\frac{1}{[\\text{A}]_0} = kt$, $t_{1/2} = \\frac{1}{k[\\text{A}]_0}$.\n**AEQS :** Pour un intermédiaire réactionnel très réactif $\\text{I}^*$, $\\frac{d[\\text{I}^*]}{dt} \\approx 0$.\n\n**3. Solutions aqueuses (acide-base, précipitation, Nernst) :**\n- **Henderson-Hasselbalch :** $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{A}^-]}{[\\text{AH}]}$.\n- **Précipitation :** produit de solubilité $K_s = [\\text{Ag}^+][\\text{Cl}^-] = s^2$ (précipitation si $Q_r > K_s$).\n- **Nernst à $298\\text{ K}$ :** $E = E^\\circ + \\frac{0{,}06}{n}\\log\\frac{a(\\text{Ox})}{a(\\text{Red})}$.",
-            en: "**1. VSEPR $\\text{AX}_p\\text{E}_q$:** Steric number $p+q$ sets electronic geometry ($2$ linear, $3$ trigonal planar, $4$ tetrahedral). **2. Kinetics & QSSA:** Order 0: $t_{1/2} = [\\text{A}]_0/(2k)$; Order 1: $t_{1/2} = \\ln 2 / k$; Order 2: $t_{1/2} = 1/(k[\\text{A}]_0)$. For reactive intermediates, $d[\\text{I}^*]/dt \\approx 0$. **3. Aqueous equilibria:** $\\text{pH} = \\text{p}K_a + \\log([\\text{A}^-]/[\\text{AH}])$, $K_s = s^2$ (1:1 salt), Nernst $E = E^\\circ + (0.06/n)\\log([\\text{Ox}]/[\\text{Red}])$."
+            fr: "**1. Architecture moléculaire (Lewis & VSEPR $\\text{AX}_p\\text{E}_q$) :**\nAutour de l'atome central $\\text{A}$ entouré de $p$ voisins $\\text{X}$ et $q$ doublets non liants $\\text{E}$, le nombre stérique $p + q$ fixe la figure de répulsion :\n- $p+q = 2$ : **linéaire** ($\\text{AX}_2$, $180^\\circ$, ex. $\\text{CO}_2$).\n- $p+q = 3$ : **trigonale plane** ($\\text{AX}_3$, $120^\\circ$, ex. $\\text{BF}_3$) ou coudée ($\\text{AX}_2\\text{E}_1$).\n- $p+q = 4$ : **tétraédrique** ($\\text{AX}_4$, $109{,}5^\\circ$), pyramidale ($\\text{AX}_3\\text{E}_1$, $\\text{NH}_3$), coudée ($\\text{AX}_2\\text{E}_2$, $\\text{H}_2\\text{O}$).\n\n**2. Mésomérie et interactions intermoléculaires :**\nLa **délocalisation** d'électrons $\\pi$ ou non liants stabilise l'espèce (formes mésomères). Les forces de **van der Waals** (Keesom, Debye, London) et les **liaisons hydrogène** ($\\text{O–H}, \\text{N–H}, \\text{F–H}$) gouvernent les températures d'ébullition et la solubilité.",
+            en: "**1. VSEPR $\\text{AX}_p\\text{E}_q$:** Steric number $p+q$ sets electronic geometry ($2$ linear, $3$ trigonal planar, $4$ tetrahedral). **2. Resonance & intermolecular forces:** Electron delocalization stabilizes molecules; van der Waals and hydrogen bonds govern boiling points and solubility."
           },
           tip: {
             fr: "Pour reconnaître immédiatement l'ordre d'une réaction avec les temps de demi-réaction : si $t_{1/2}$ est **indépendant** de $[\\text{A}]_0$ $\\implies$ ordre **1** ; si $t_{1/2} \\propto 1/[\\text{A}]_0$ $\\implies$ ordre **2** ; si $t_{1/2} \\propto [\\text{A}]_0$ $\\implies$ ordre **0** !",

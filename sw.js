@@ -1,5 +1,5 @@
-// Offline-capable Service Worker for AetherPhysique PWA (v1.3)
-const CACHE_NAME = "aetherphysique-v1.3";
+// Offline-capable Service Worker for AetherPhysique PWA (v1.4)
+const CACHE_NAME = "aetherphysique-v1.4";
 
 const PRECACHE_ASSETS = [
   "./",
@@ -20,6 +20,7 @@ const PRECACHE_ASSETS = [
   "./js/curriculum/prepa-pc-sup-ext.js",
   "./js/curriculum/prepa-pc-spe-ext.js",
   "./js/curriculum/ext-pc-v13.js",
+  "./js/curriculum/ext-pc-v14.js",
   "./js/curriculum/index.js",
   "./js/revision-pc.js",
   "./js/demonstrations-pc.js",

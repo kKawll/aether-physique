@@ -1,4 +1,4 @@
-# AetherPhysique — v1.3 (Programme complet 80 chapitres · PWA)
+# AetherPhysique — v1.4 (Programme complet 97 chapitres séparés · PWA)
 
 Application web installable (**PWA**) d'apprentissage de la **Physique-Chimie** conforme au programme français, de la **Seconde jusqu'aux Classes Préparatoires (MPSI, PCSI, MP, PC, PSI)**, avec **schémas scientifiques SVG annotés**, rendu **LaTeX (KaTeX)** et **mode hors-ligne**.
 
@@ -10,10 +10,10 @@ Application web installable (**PWA**) d'apprentissage de la **Physique-Chimie** 
 - **iPhone / iPad (Safari)** : ouvre le lien puis **Partager → Sur l'écran d'accueil**.
 - **Mode hors-ligne** : une fois ouverte une première fois, l'appli fonctionne même sans connexion internet grâce au Service Worker (`sw.js`).
 
-## Fonctionnalités principales (v1.3)
-- **Programme complet (80 chapitres alignés sur Hatier 2nde/1ère/Term, Dunod Tout-en-Un MPSI/PCSI/MP/PC/PSI et H-Prépa Chimie)** :
-  - **Lycée (30 chapitres — 80 XP/chapitre)** : Seconde (9), Première Spé (10), Terminale Spé (11).
-  - **Prépa (50 chapitres — 240 XP/chapitre par filière)** : Sup (**MPSI** 10, **PCSI** 10) et Spé (**MP** 10, **PC** 10, **PSI** 10).
+## Fonctionnalités principales (v1.4)
+- **Programme complet sans doublon ni regroupement (97 chapitres alignés sur Hatier 2nde/1ère/Term, Dunod Tout-en-Un MPSI/PCSI/MP/PC/PSI et H-Prépa Chimie)** :
+  - **Lycée (37 chapitres)** : Seconde (10), Première Spé (12), Terminale Spé (15).
+  - **Prépa (60 chapitres)** : Sup (**MPSI** 11, **PCSI** 15) et Spé (**MP** 11, **PC** 12, **PSI** 11).
 - **45 schémas scientifiques vectoriels SVG** intégrés aux cours (dilution, atome, VSEPR, Beer-Lambert, radioactivité, photoélectrique, Snell-Descartes, circuits Ohm/RC/RLC, titrage pH-métrique, lentille mince, prédominance pH, cinétique $t_{1/2}$, tir parabolique, diffraction, Michelson, Gauss, Lorentz, Coriolis, solide en rotation, corde stationnaire, Clapeyron $(P,v)$, cycle de Carnot, cristallographie CFC, lunette afocale, Archimède, ondes EM, puits quantique, effet tunnel, loi de Fourier, Venturi/Bernoulli, pile Daniell, diagramme E-pH, rails de Laplace, diagramme de Bode, effet de peau…).
 - **Parcours pédagogique par chapitre** : cours détaillé + schéma + exemple résolu pas à pas → série de **10 exercices** (validation ≥ 80 %) → **test de conclusion**.
 - **📐 Démonstrations de lois exigibles** (Terminale Spé & Prépa) dans le Cours et dans l'Espace Révision.

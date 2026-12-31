@@ -154,23 +154,23 @@ window.CurriculumPCExt_PrepaSpe = [
     chapter: {
       id: "mp-pc-electro-magneto",
       title: {
-        fr: "Électrostatique (Gauss) et magnétostatique (Ampère)",
-        en: "Electrostatics (Gauss's Law) & Magnetostatics (Ampère's Law)"
+        fr: "Électrostatique et théorème de Gauss",
+        en: "Electrostatics & Gauss's Law"
       },
       subtitle: {
-        fr: "Symétries, théorème de Gauss $\\iint_\\Sigma \\vec{E}\\cdot d\\vec{S} = Q_{\\text{int}}/\\varepsilon_0$, Ampère $\\oint_\\Gamma \\vec{B}\\cdot d\\vec{\\ell} = \\mu_0 I_{\\text{enl}}$",
-        en: "Symmetries, Gauss's law, Ampère's law, electrostatic & magnetic energy"
+        fr: "Symétries, théorème de Gauss $\\iint_\\Sigma \\vec{E}\\cdot d\\vec{S} = Q_{\\text{int}}/\\varepsilon_0$, potentiel $V$, condensateur plan et énergie $u_e$",
+        en: "Symmetries, Gauss's law, electrostatic potential $V$, parallel-plate capacitor & energy $u_e$"
       },
       diagram: "gauss",
       sections: [
         {
           title: {
-            fr: "1. Symétries, théorème de Gauss et théorème d'Ampère",
-            en: "1. Symmetries, Gauss's Law & Ampère's Law"
+            fr: "1. Symétries, théorème de Gauss, potentiel et énergie électrostatique",
+            en: "1. Symmetries, Gauss's Law, Potential & Electrostatic Energy"
           },
           content: {
-            fr: "**Méthode universelle en 4 étapes (Gauss & Ampère) :**\n1. **Invariances** des sources $\\implies$ variables dont dépend la norme du champ.\n2. **Symétries (principe de Curie) :**\n   - $\\vec{E}$ appartient à tout plan de symétrie $\\Pi_s$ des charges et est $\\perp$ à tout plan d'antisymétrie $\\Pi_a$.\n   - $\\vec{B}$ (vecteur axial) est $\\perp$ à tout plan de symétrie $\\Pi_s$ des courants et appartient à tout plan d'antisymétrie $\\Pi_a$.\n3. **Théorème de Gauss :** $\\iint_\\Sigma \\vec{E}\\cdot d\\vec{S} = \\frac{Q_{\\text{int}}}{\\varepsilon_0}$ (sphère chargée, cylindre infini, plan infini $E = \\frac{\\sigma}{2\\varepsilon_0}$).\n4. **Théorème d'Ampère :** $\\oint_\\Gamma \\vec{B}\\cdot d\\vec{\\ell} = \\mu_0 I_{\\text{enl}}$ (fil infini $B = \\frac{\\mu_0 I}{2\\pi r}$, solénoïde infini $B = \\mu_0 n I$, tore).\n\n**Potentiel et condensateur plan :** $\\vec{E} = -\\vec{\\nabla} V$, capacité d'un condensateur plan $C = \\frac{\\varepsilon_0 S}{e}$, densité d'énergie $u_{em} = \\frac{1}{2}\\varepsilon_0 E^2 + \\frac{B^2}{2\\mu_0}$.",
-            en: "**Universal 4-step method:**\n1. **Invariances** reduce coordinate dependencies.\n2. **Symmetries:** $\\vec{E}$ lies in charge symmetry planes; $\\vec{B}$ (pseudovector) is perpendicular to current symmetry planes.\n3. **Gauss's law:** $\\iint_\\Sigma \\vec{E}\\cdot d\\vec{S} = Q_{\\text{int}}/\\varepsilon_0$ (infinite plane: $E = \\sigma/(2\\varepsilon_0)$).\n4. **Ampère's law:** $\\oint_\\Gamma \\vec{B}\\cdot d\\vec{\\ell} = \\mu_0 I_{\\text{enc}}$ (infinite wire: $B = \\mu_0 I/(2\\pi r)$; infinite solenoid: $B = \\mu_0 n I$)."
+            fr: "**Méthode d'application du théorème de Gauss :**\n1. **Invariances** de la distribution de charges $\\implies$ variables dont dépend $\\vec{E}$.\n2. **Symétries (principe de Curie) :** $\\vec{E}$ appartient à tout plan de symétrie $\\Pi_s$ des charges et est $\\perp$ à tout plan d'antisymétrie $\\Pi_a$.\n3. **Théorème de Gauss :** pour toute surface fermée $\\Sigma$, $\\iint_\\Sigma \\vec{E}\\cdot d\\vec{S} = \\frac{Q_{\\text{int}}}{\\varepsilon_0}$ (sphère chargée, cylindre infini, plan infini $E = \\frac{\\sigma}{2\\varepsilon_0}$).\n\n**Potentiel et condensateur plan :** $\\vec{E} = -\\vec{\\nabla} V$, capacité d'un condensateur plan $C = \\frac{\\varepsilon_0 S}{e}$, densité volumique d'énergie électrostatique $u_e = \\frac{1}{2}\\varepsilon_0 E^2$.",
+            en: "**Gauss's law method:** Invariances & charge symmetry planes ($\vec{E} \\in \\Pi_s$), then $\\iint_\\Sigma \\vec{E}\\cdot d\\vec{S} = Q_{\\text{int}}/\\varepsilon_0$ (infinite plane $E = \\sigma/(2\\varepsilon_0)$). Potential $\\vec{E} = -\\nabla V$, capacitance $C = \\varepsilon_0 S/e$, energy density $u_e = \\frac{1}{2}\\varepsilon_0 E^2$."
           },
           tip: {
             fr: "Ne confonds jamais $\\vec{E}$ et $\\vec{B}$ par symétrie : un plan de symétrie $\\Pi_s$ **contient** $\\vec{E}$ mais est **orthogonal** à $\\vec{B}$ !",
@@ -445,12 +445,12 @@ window.CurriculumPCExt_PrepaSpe = [
     chapter: {
       id: "pc-pc-maxwell-em",
       title: {
-        fr: "Électromagnétisme : Gauss, Ampère, Maxwell et rayonnement dipolaire",
-        en: "Electromagnetism: Gauss, Ampère, Maxwell & Dipole Radiation"
+        fr: "Équations de Maxwell, Poynting et rayonnement dipolaire",
+        en: "Maxwell's Equations, Poynting Theorem & Dipole Radiation"
       },
       subtitle: {
-        fr: "Les 4 équations de Maxwell, vecteur de Poynting $\\vec{\\Pi} = \\frac{\\vec{E}\\wedge\\vec{B}}{\\mu_0}$, potentiels retardés et dipôle",
-        en: "Maxwell's equations, Poynting theorem, electromagnetic energy & dipole radiation"
+        fr: "Les 4 équations de Maxwell, vecteur de Poynting $\\vec{\\Pi} = \\frac{\\vec{E}\\wedge\\vec{B}}{\\mu_0}$, pression de radiation et dipôle",
+        en: "Maxwell's equations, Poynting vector, radiation pressure & dipole radiation"
       },
       diagram: "gauss",
       sections: [
@@ -517,23 +517,23 @@ window.CurriculumPCExt_PrepaSpe = [
     chapter: {
       id: "pc-pc-transferts-thermo",
       title: {
-        fr: "Transferts thermiques (Fourier, convection, rayonnement) et machines",
-        en: "Heat Transfer (Fourier, Convection, Radiation) & Thermal Machines"
+        fr: "Transferts thermiques : diffusion (Fourier) et convection",
+        en: "Heat Transfer: Diffusion (Fourier) & Convection"
       },
       subtitle: {
-        fr: "Équation de la chaleur, loi de Newton $h$, Stefan-Boltzmann $\\sigma T^4$, résistances thermiques et Carnot",
-        en: "Heat equation, Newton's cooling law, Stefan-Boltzmann radiation & Carnot cycles"
+        fr: "Loi de Fourier, équation de la chaleur $\\partial_t T = D\\Delta T$, loi de Newton ($h$) et résistances thermiques",
+        en: "Fourier's law, heat equation $\\partial_t T = D\\Delta T$, Newton's cooling law & thermal resistances"
       },
       diagram: "fourier",
       sections: [
         {
           title: {
-            fr: "1. Conduction, convection, rayonnement thermique et machines",
-            en: "1. Conduction, Convection, Thermal Radiation & Heat Engines"
+            fr: "1. Conduction thermique (Fourier), équation de la chaleur et convection (Newton)",
+            en: "1. Thermal Conduction (Fourier), Heat Equation & Convection (Newton)"
           },
           content: {
-            fr: "**Les 3 modes de transfert thermique :**\n1. **Conduction (loi de Fourier) :** $\\vec{j}_{th} = -\\lambda\\vec{\\nabla} T$. Sans source interne, le bilan local donne l'**équation de la chaleur** :\n$$\\frac{\\partial T}{\\partial t} = D\\,\\Delta T \\quad \\text{avec} \\quad D = \\frac{\\lambda}{\\rho c} \\; (\\text{diffusivité thermique, temps caractéristique } \\tau \\sim \\frac{L^2}{D}).$$\nEn régime permanent 1D : $\\Phi = \\frac{T_1 - T_2}{R_{th}}$ avec $R_{\\text{cond}} = \\frac{e}{\\lambda S}$.\n2. **Convection (loi de Newton) :** $\\Phi = h S (T_{\\text{paroi}} - T_{\\text{fluide}})$, soit $R_{\\text{conv}} = \\frac{1}{h S}$.\n3. **Rayonnement (loi de Stefan-Boltzmann) :** un corps noir à $T$ rayonne une émittance $M = \\sigma T^4$ ($\\sigma \\approx 5{,}67\\times 10^{-8}\\text{ W}\\cdot\\text{m}^{-2}\\cdot\\text{K}^{-4}$) et un pic spectral $\\lambda_{\\max} T = 2{,}9\\times 10^{-3}\\text{ m}\\cdot\\text{K}$ (Wien).\n\n**Machines thermiques dithermes :**\n- **Moteur :** $\\eta \\le 1 - \\frac{T_F}{T_C}$ · **Réfrigérateur :** $e_f = \\frac{Q_F}{W} \\le \\frac{T_F}{T_C - T_F}$ · **Pompe à chaleur :** $\\text{COP} = \\frac{-Q_C}{W} \\le \\frac{T_C}{T_C - T_F}$.",
-            en: "**Three heat-transfer modes:**\n1. **Conduction (Fourier):** $\\vec{j}_{th} = -\\lambda\\nabla T$, heat equation $\\partial_t T = D\\Delta T$ with $D = \\lambda/(\\rho c)$ and diffusion time $\\tau \\sim L^2/D$; slab thermal resistance $R_{\\text{cond}} = e/(\\lambda S)$.\n2. **Convection (Newton):** $\\Phi = h S (T_w - T_f)$, $R_{\\text{conv}} = 1/(hS)$.\n3. **Radiation (Stefan-Boltzmann & Wien):** $M = \\sigma T^4$, $\\lambda_{\\max} T \\approx 2.9\\times 10^{-3}\\text{ m}\\cdot\\text{K}$.\n**Thermal machines:** Engine $\\eta \\le 1 - T_F/T_C$; Fridge $e_f \\le T_F/(T_C - T_F)$; Heat pump $\\text{COP} \\le T_C/(T_C - T_F)$."
+            fr: "**1. Conduction thermique (loi de Fourier) :**\n$\\vec{j}_{th} = -\\lambda\\vec{\\nabla} T$. Sans source interne, le bilan local donne l'**équation de la chaleur** :\n$$\\frac{\\partial T}{\\partial t} = D\\,\\Delta T \\quad \\text{avec} \\quad D = \\frac{\\lambda}{\\rho c} \\; (\\text{diffusivité thermique, temps caractéristique } \\tau \\sim \\frac{L^2}{D}).$$\nEn régime permanent 1D : $\\Phi = \\frac{T_1 - T_2}{R_{th}}$ avec $R_{\\text{cond}} = \\frac{e}{\\lambda S}$.\n\n**2. Convection (loi de Newton) et association de résistances :**\n$\\Phi = h S (T_{\\text{paroi}} - T_{\\text{fluide}})$, soit une résistance convective $R_{\\text{conv}} = \\frac{1}{h S}$. Les résistances thermiques en série s'additionnent ($R_{\\text{eq}} = \\sum R_i$), permettant de modéliser un double vitrage ou une paroi isolée.",
+            en: "**1. Conduction (Fourier):** $\\vec{j}_{th} = -\\lambda\\nabla T$, heat equation $\\partial_t T = D\\Delta T$ with $D = \\lambda/(\\rho c)$ and $\\tau \\sim L^2/D$; slab resistance $R_{\\text{cond}} = e/(\\lambda S)$. **2. Convection (Newton):** $\\Phi = h S (T_w - T_f)$, $R_{\\text{conv}} = 1/(hS)$, adding in series."
           },
           tip: {
             fr: "Retiens toujours $\\text{COP}_{\\text{PAC}} = e_{f,\\text{frigo}} + 1$ (par le 1er principe $-Q_C = Q_F + W$) et que la diffusion thermique obéit à $L \\sim \\sqrt{D\\,t}$ !",
@@ -589,12 +589,12 @@ window.CurriculumPCExt_PrepaSpe = [
     chapter: {
       id: "pc-pc-quantique",
       title: {
-        fr: "Mécanique quantique : Schrödinger, puits, effet tunnel et orbitales",
-        en: "Quantum Mechanics: Schrödinger Equation, Wells, Tunneling & Orbitals"
+        fr: "Mécanique quantique : Schrödinger, puits de potentiel et effet tunnel",
+        en: "Quantum Mechanics: Schrödinger Equation, Potential Wells & Tunneling"
       },
       subtitle: {
-        fr: "Équation de Schrödinger stationnaire, puits infini $E_n = \\frac{n^2 h^2}{8mL^2}$, barrière tunnel et nombres quantiques",
-        en: "Stationary Schrödinger equation, infinite well, quantum tunneling & atomic orbitals"
+        fr: "Équation de Schrödinger stationnaire, puits infini $E_n = \\frac{n^2 h^2}{8mL^2}$, confinement et barrière tunnel",
+        en: "Stationary Schrödinger equation, infinite well, confinement & quantum tunneling"
       },
       diagram: "tunnel",
       sections: [
@@ -736,14 +736,14 @@ window.CurriculumPCExt_PrepaSpe = [
     chapter: {
       id: "psi-pc-maxwell",
       title: {
-        fr: "Électromagnétisme : Gauss, Ampère, Maxwell et ondes EM",
-        en: "Electromagnetism: Gauss, Ampère, Maxwell & EM Waves"
+        fr: "Équations de Maxwell, ondes EM, réflexion et effet de peau",
+        en: "Maxwell's Equations, EM Waves, Reflection & Skin Effect"
       },
       subtitle: {
-        fr: "Équations de Maxwell, ARQS, équation de d'Alembert, guide d'ondes et réflexion sur métal parfait",
-        en: "Maxwell's equations, quasi-statics, wave equation, waveguides & perfect conductor reflection"
+        fr: "Maxwell, ARQS, équation de d'Alembert, guide d'ondes, réflexion sur métal parfait et épaisseur de peau $\\delta$",
+        en: "Maxwell's equations, wave equation, waveguides, reflection & skin depth $\\delta$"
       },
-      diagram: "gauss",
+      diagram: "effet-peau",
       sections: [
         {
           title: {
@@ -952,12 +952,12 @@ window.CurriculumPCExt_PrepaSpe = [
     chapter: {
       id: "psi-pc-thermo-indus",
       title: {
-        fr: "Transferts thermiques (Fourier) et thermodynamique industrielle",
-        en: "Heat Transfer (Fourier) & Industrial Thermodynamics"
+        fr: "Thermodynamique industrielle (1er principe en système ouvert et cycles)",
+        en: "Industrial Thermodynamics (Open Systems & Power Cycles)"
       },
       subtitle: {
-        fr: "1er principe industriel $\\Delta h = w_u + q$, tuyères, turbines, compresseurs, échangeurs et cycles de Rankine / Beau de Rochas",
-        en: "Steady-flow energy equation $\\Delta h = w_u + q$, turbines, compressors, heat exchangers & power cycles"
+        fr: "1er principe industriel $\\Delta h = w_u + q$, tuyères, turbines, compresseurs, Joule-Thomson et cycles moteurs",
+        en: "Steady-flow energy equation $\\Delta h = w_u + q$, turbines, compressors, throttling & power cycles"
       },
       diagram: "carnot",
       sections: [
@@ -1024,8 +1024,8 @@ window.CurriculumPCExt_PrepaSpe = [
     chapter: {
       id: "psi-pc-chimie-corrosion",
       title: {
-        fr: "Chimie PSI : cinétique, corrosion, piles Nernst et diagrammes E-pH",
-        en: "PSI Chemistry: Kinetics, Corrosion, Nernst Cells & Pourbaix Diagrams"
+        fr: "Électrochimie PSI : loi de Nernst, diagrammes E-pH et corrosion",
+        en: "PSI Electrochemistry: Nernst Law, Pourbaix Diagrams & Corrosion"
       },
       subtitle: {
         fr: "Loi de Nernst, diagrammes potentiel-pH (immunité, corrosion, passivation), courbes intensité-potentiel et protection",

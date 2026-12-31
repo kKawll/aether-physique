@@ -82,23 +82,23 @@ window.CurriculumPCExt_V13 = [
     chapter: {
       id: "2nde-pc-spectres-capteurs",
       title: {
-        fr: "Spectres lumineux, dispersion et capteurs électriques",
-        en: "Light Spectra, Dispersion & Electrical Sensors"
+        fr: "Spectres lumineux et dispersion de la lumière",
+        en: "Light Spectra & Optical Dispersion"
       },
       subtitle: {
-        fr: "Domaine visible ($400\\text{–}800\\text{ nm}$), spectres continus et de raies, loi de Wien qualitative et caractéristiques de capteurs ($R(T)$)",
-        en: "Visible range ($400\\text{–}800\\text{ nm}$), continuous & line spectra, thermal emission and resistive sensors ($R(T)$)"
+        fr: "Domaine visible ($400\\text{–}800\\text{ nm}$), lumière monochromatique, prisme dispersif, spectres continus et de raies",
+        en: "Visible range ($400\\text{–}800\\text{ nm}$), prism dispersion, continuous thermal & atomic line spectra"
       },
       diagram: "snell",
       sections: [
         {
           title: {
-            fr: "1. Spectres d'émission, dispersion de la lumière et capteurs électriques",
-            en: "1. Emission Spectra, Light Dispersion & Electrical Sensors"
+            fr: "1. Dispersion de la lumière blanche et spectres d'émission",
+            en: "1. Dispersion of White Light & Emission Spectra"
           },
           content: {
-            fr: "**Lumière monochromatique et polychromatique :**\nUne lumière **monochromatique** (laser) est caractérisée par une unique longueur d'onde dans le vide $\\lambda$. Le **domaine visible** s'étend de $\\lambda = 400\\text{ nm}$ (violet) à $\\lambda = 800\\text{ nm}$ (rouge). La célérité de la lumière dans le vide vaut $c = 3{,}00 \\times 10^8\\text{ m}\\cdot\\text{s}^{-1}$, avec :\n$$\\lambda = \\frac{c}{f} \\quad \\text{et} \\quad \\text{indice de réfraction } n = \\frac{c}{v} \\ge 1.$$\nUn prisme est un milieu **dispersif** : son indice $n(\\lambda)$ dépend de $\\lambda$, ce qui décompose la lumière blanche.\n\n**Spectres d'émission :**\n- **Spectre continu d'origine thermique** (corps chaud) : plus la température $T$ est élevée, plus le spectre s'enrichit vers le violet/bleu.\n- **Spectre de raies d'émission** (gaz excité à basse pression) : ensemble discret de raies colorées formant la **signature unique** d'un élément chimique.\n\n**Capteurs électriques (CTN, photorésistance LDR) :**\nUn capteur convertit une grandeur physique (température $T$, éclairement $E$) en une grandeur électrique (résistance $R$, tension $U$). On utilise sa **courbe d'étalonnage** $U = f(T)$ ou $R = f(T)$ dans un pont diviseur :\n$$U_2 = U_0 \\frac{R_2}{R_1 + R_2}.$$",
-            en: "**Monochromatic vs polychromatic light:**\nThe **visible spectrum** spans $\\lambda = 400\\text{ nm}$ (violet) to $800\\text{ nm}$ (red), with $c = 3.00 \\times 10^8\\text{ m}\\cdot\\text{s}^{-1}$ and $\\lambda = c/f$. A prism is **dispersive**: $n(\\lambda)$ varies with wavelength.\n\n**Emission spectra:**\n- **Continuous thermal spectrum:** hotter bodies emit more blue/violet light.\n- **Line emission spectrum:** discrete lines uniquely identify an atomic element.\n\n**Electrical sensors (NTC thermistor, LDR):**\nA sensor converts temperature or illumination into resistance $R$ or voltage $U$, read via a voltage divider $U_2 = U_0 \\frac{R_2}{R_1 + R_2}$."
+            fr: "**Lumière monochromatique et polychromatique :**\nUne lumière **monochromatique** (laser) est caractérisée par une unique longueur d'onde dans le vide $\\lambda$. Le **domaine visible** s'étend de $\\lambda = 400\\text{ nm}$ (violet) à $\\lambda = 800\\text{ nm}$ (rouge). La célérité de la lumière dans le vide vaut $c = 3{,}00 \\times 10^8\\text{ m}\\cdot\\text{s}^{-1}$, avec :\n$$\\lambda = \\frac{c}{f} \\quad \\text{et} \\quad \\text{indice de réfraction } n = \\frac{c}{v} \\ge 1.$$\nUn prisme est un milieu **dispersif** : son indice $n(\\lambda)$ dépend de $\\lambda$, ce qui décompose la lumière blanche.\n\n**Spectres d'émission :**\n- **Spectre continu d'origine thermique** (corps chaud) : plus la température $T$ est élevée, plus le spectre s'enrichit vers le violet/bleu.\n- **Spectre de raies d'émission** (gaz excité à basse pression) : ensemble discret de raies colorées formant la **signature unique** d'un élément chimique.",
+            en: "**Visible spectrum:** $\\lambda \\in [400, 800]\\text{ nm}$, $\\lambda = c/f$, prism dispersion $n(\\lambda)$. **Emission spectra:** continuous thermal spectra shift blue as $T$ rises; line spectra uniquely identify chemical elements."
           },
           tip: {
             fr: "Retiens l'ordre des longueurs d'onde : **UV $< 400\\text{ nm} <$ Violet → Bleu → Vert → Jaune → Orange → Rouge $< 800\\text{ nm} <$ Infrarouge**.",
@@ -222,23 +222,23 @@ window.CurriculumPCExt_V13 = [
     chapter: {
       id: "1ere-pc-elec-photon",
       title: {
-        fr: "Champ électrostatique, puissance électrique et photon ($E = h\\nu$)",
-        en: "Electrostatic Field, Electrical Power & Photon Energy ($E = h\\nu$)"
+        fr: "Puissance, énergie et rendement d'un circuit électrique",
+        en: "Electrical Power, Energy & Source Efficiency"
       },
       subtitle: {
-        fr: "Loi de Coulomb, champ $\\vec{E} = \\vec{F}/q$, bilan de puissance ($P = UI$, effet Joule $rI^2$), photon et niveaux d'énergie",
-        en: "Coulomb's law, electric field $\\vec{E} = \\vec{F}/q$, power balance (Joule losses), photons & quantized atomic levels"
+        fr: "Bilan de puissance ($\\mathcal{P} = UI$), effet Joule ($\\mathcal{P}_J = rI^2$), générateur réel $(E, r)$ et rendement $\\eta$",
+        en: "Power balance ($\\mathcal{P} = UI$), Joule heating ($rI^2$), real voltage source $(E, r)$ & efficiency"
       },
-      diagram: "photoelectrique",
+      diagram: "circuit-ohm",
       sections: [
         {
           title: {
-            fr: "1. Interaction électrostatique, bilan de puissance électrique et modèle du photon",
-            en: "1. Electrostatic Field, Electrical Power Balance & Photon Model"
+            fr: "1. Puissance, effet Joule et bilan énergétique d'un circuit électrique",
+            en: "1. Electrical Power, Joule Effect & Circuit Energy Balance"
           },
           content: {
-            fr: "**Loi de Coulomb et champ électrostatique :**\nDeux charges ponctuelles $q_1, q_2$ distantes de $d$ exercent une force de norme $F = k\\frac{|q_1 q_2|}{d^2}$ ($k = 8{,}99 \\times 10^9\\text{ N}\\cdot\\text{m}^2\\cdot\\text{C}^{-2}$). Une charge $q$ placée dans un champ $\\vec{E}$ subit la force :\n$$\\vec{F} = q\\vec{E} \\qquad (E \\text{ en V}\\cdot\\text{m}^{-1} = \\text{N}\\cdot\\text{C}^{-1}).$$\nDans un condensateur plan (distance $d$, tension $U$), le champ est uniforme et $E = U / d$.\n\n**Puissance, énergie et rendement d'un générateur réel $(E_{\\text{fém}}, r)$ :**\n- Puissance électrique reçue ou fournie : $\\mathcal{P} = U \\cdot I$ (en $\\text{W}$), énergie $E = \\mathcal{P} \\cdot \\Delta t$ (en $\\text{J}$).\n- Pour un générateur réel ($U = E_{\\text{fém}} - r I$) : $\\mathcal{P}_{\\text{tot}} = E_{\\text{fém}} I = U I + r I^2$ (pertes par effet Joule $\\mathcal{P}_J = r I^2$), rendement $\\eta = \\frac{U}{E_{\\text{fém}}}$.\n\n**Modèle particulaire de la lumière (photon) :**\nLa lumière transporte son énergie par quanta appelés **photons** d'énergie :\n$$E_{\\text{photon}} = h\\nu = \\frac{hc}{\\lambda} \\qquad (h = 6{,}63 \\times 10^{-34}\\text{ J}\\cdot\\text{s}, \\quad 1\\text{ eV} = 1{,}60 \\times 10^{-19}\\text{ J}).$$\nLors d'une transition entre deux niveaux quantifiés d'un atome ($E_p > E_n$), l'atome émet ou absorbe un photon tel que $|\\Delta E| = E_p - E_n = h\\nu$.",
-            en: "**Electrostatic field:**\nA charge $q$ in an electric field $\\vec{E}$ experiences $\\vec{F} = q\\vec{E}$; between parallel plates, $E = U/d$.\n\n**Electrical power & efficiency:**\nFor a real voltage source ($U = E_{\\text{emf}} - rI$), delivered power is $UI = E_{\\text{emf}} I - rI^2$ (Joule dissipation $\\mathcal{P}_J = rI^2$) and efficiency is $\\eta = U / E_{\\text{emf}}$.\n\n**Photon energy & atomic transitions:**\n$$E = h\\nu = \\frac{hc}{\\lambda}, \\qquad |\\Delta E| = E_p - E_n = h\\nu.$$"
+            fr: "**Puissance et énergie électrique :**\nUn dipôle soumis à une tension $U$ et traversé par un courant $I$ reçoit ou fournit la puissance $\\mathcal{P} = U \\cdot I$ (en watts $\\text{W}$). Pendant une durée $\\Delta t$, l'énergie transférée vaut $E = \\mathcal{P} \\cdot \\Delta t$ (en joules $\\text{J}$ ; $1\\text{ kWh} = 3{,}6\\times 10^6\\text{ J}$).\n\n**Effet Joule et générateur réel $(E_{\\text{fém}}, r)$ :**\n- Dans un conducteur ohmique de résistance $R$, toute l'énergie électrique est dissipée en chaleur : $\\mathcal{P}_J = R I^2 = U^2 / R$.\n- Pour une pile réelle ($U = E_{\\text{fém}} - r I$) : le bilan de puissance s'écrit $E_{\\text{fém}} I = U I + r I^2$, et le **rendement** du générateur vaut :\n$$\\eta = \\frac{\\mathcal{P}_{\\text{utile}}}{\\mathcal{P}_{\\text{totale}}} = \\frac{U}{E_{\\text{fém}}} = 1 - \\frac{rI}{E_{\\text{fém}}}.$$",
+            en: "**Electrical power & efficiency:** $\\mathcal{P} = UI$, $E = \\mathcal{P}\\Delta t$, Joule losses $\\mathcal{P}_J = rI^2$. For a real source ($U = E_{\\text{emf}} - rI$), efficiency is $\\eta = U / E_{\\text{emf}}$."
           },
           tip: {
             fr: "Retiens l'astuce ultra-rapide pour les transitions atomiques : $h c \\approx 1240\\text{ eV}\\cdot\\text{nm}$, donc $\\lambda(\\text{nm}) \\approx \\frac{1240}{\\Delta E(\\text{eV})}$ !",
@@ -298,23 +298,23 @@ window.CurriculumPCExt_V13 = [
     chapter: {
       id: "term-pc-titrages-electrolyse",
       title: {
-        fr: "Titrages pH-métriques, conductimétriques et électrolyse",
-        en: "pH-Metric & Conductimetric Titrations & Electrolysis"
+        fr: "Titrages pH-métriques et conductimétriques",
+        en: "pH-Metric & Conductimetric Titrations"
       },
       subtitle: {
-        fr: "Méthode des tangentes, dérivée $d\\text{pH}/dV$, rupture de pente de $\\sigma(V)$, transformations forcées et loi de Faraday ($Q = I\\Delta t = n(e^-)F$)",
-        en: "Tangent method, $d\\text{pH}/dV$ peak, conductivity slope break, forced redox reactions & Faraday's law"
+        fr: "Équivalence, méthode des tangentes, pic de $d\\text{pH}/dV$, demi-équivalence ($\\text{pH} = \\text{p}K_a$) et loi de Kohlrausch $\\sigma(V)$",
+        en: "Equivalence point, tangent method, $d\\text{pH}/dV$ peak, half-equivalence & Kohlrausch conductivity $\\sigma(V)$"
       },
       diagram: "titrage-ph",
       sections: [
         {
           title: {
-            fr: "1. Suivis de titrages (pH-métrie, conductimétrie) et électrolyse",
-            en: "1. pH/Conductimetric Titrations & Electrolysis"
+            fr: "1. Suivis de titrages par pH-métrie et par conductimétrie",
+            en: "1. pH-Metric & Conductimetric Titration Monitoring"
           },
           content: {
-            fr: "**Titrage pH-métrique et conductimétrique :**\nUne réaction support de titrage doit être **rapide et totale**. À l'équivalence ($V = V_E$), les réactifs titré et titrant ont été introduits dans les proportions stœchiométriques ($\\frac{n_A}{a} = \\frac{n_B}{b}$).\n- **En pH-métrie** : $V_E$ correspond au point d'inflexion du saut de pH, repéré par la **méthode des tangentes** ou le pic de la dérivée $\\frac{d\\text{pH}}{dV}$. Pour un acide faible titré par une base forte, à la demi-équivalence ($V = V_E/2$), $\\text{pH} = \\text{p}K_a$.\n- **En conductimétrie** : $\\sigma = \\sum_i \\lambda_i [X_i]$ (loi de Kohlrausch). Le tracé $\\sigma(V)$ présente deux portions de droites dont l'intersection donne $V_E$ (car $\\lambda_{\\text{H}_3\\text{O}^+}$ et $\\lambda_{\\text{HO}^-}$ sont très grandes).\n\n**Transformations forcées : électrolyse :**\nUn générateur impose le sens du courant, forçant une réaction d'oxydoréduction en sens inverse de son évolution spontanée ($Q_r$ s'éloigne de $K$).\n- **Anode** (reliée au pôle $+$ du générateur) : **oxydation**.\n- **Cathode** (reliée au pôle $-$ du générateur) : **réduction**.\n- **Bilan quantitatif (Faraday)** : la charge électrique transférée pendant $\\Delta t$ sous un courant constant $I$ vaut :\n$$Q = I \\cdot \\Delta t = n(e^-) \\cdot F \\qquad \\text{avec } F = \\mathcal{N}_A \\cdot e \\approx 96\\,500\\text{ C}\\cdot\\text{mol}^{-1}.$$",
-            en: "**pH-metric & conductimetric titrations:**\nThe titration reaction must be **fast and complete**. At equivalence ($V_E$), reactants are in stoichiometric ratio. In pH-metry, $V_E$ is found via the tangent method or maximum of $d\\text{pH}/dV$ (at $V_E/2$, $\\text{pH} = \\text{p}K_a$ for a weak acid). In conductimetry, $\\sigma = \\sum \\lambda_i [X_i]$ exhibits two intersecting linear branches.\n\n**Electrolysis (forced reaction):**\nAn external power supply drives redox opposite to spontaneous evolution: **oxidation at the anode ($+$)** and **reduction at the cathode ($-$)**.\n$$Q = I \\Delta t = n(e^-) F \\qquad (F \\approx 96\\,500\\text{ C}\\cdot\\text{mol}^{-1}).$$"
+            fr: "**Principe d'un titrage direct :**\nLa réaction support de titrage doit être **rapide et totale**. À l'équivalence ($V = V_E$), les réactifs titré et titrant ont été introduits dans les proportions stœchiométriques ($\\frac{C_A V_A}{a} = \\frac{C_B V_E}{b}$).\n- **Suivi pH-métrique** : $V_E$ correspond au point d'inflexion du saut de pH, repéré par la **méthode des tangentes parallèles** ou le maximum de la dérivée $\\frac{d\\text{pH}}{dV}$. Pour un acide faible titré par une base forte, à la demi-équivalence ($V = V_E/2$), $\\text{pH} = \\text{p}K_a$.\n- **Suivi conductimétrique** : la conductivité vaut $\\sigma = \\sum_i \\lambda_i [X_i]$ (loi de Kohlrausch). Le tracé $\\sigma(V)$ présente deux portions de droites dont l'intersection donne $V_E$ (car les ions $\\text{H}_3\\text{O}^+$ et $\\text{HO}^-$ ont des conductivités molaires ioniques très élevées).",
+            en: "**Direct titrations:** Fast and complete reaction with stoichiometric ratio at $V_E$. In pH-metry, $V_E$ is found by tangent method or $d\\text{pH}/dV$ peak ($\\text{pH} = \\text{p}K_a$ at $V_E/2$). In conductimetry, $\\sigma = \\sum \\lambda_i [X_i]$ exhibits two linear segments intersecting at $V_E$."
           },
           tip: {
             fr: "Dans une **pile** comme dans un **électrolyseur**, l'**A**node est toujours le siège de l'**O**xydation (deux voyelles) et la **C**athode toujours le siège de la **R**éduction (deux consonnes) ! Seules les polarités ($+ / -$) s'inversent.",
@@ -370,23 +370,23 @@ window.CurriculumPCExt_V13 = [
     chapter: {
       id: "term-pc-fluides-lunette",
       title: {
-        fr: "Mécanique des fluides (Bernoulli) et lunette astronomique",
-        en: "Fluid Mechanics (Bernoulli) & Astronomical Telescope"
+        fr: "Mécanique des fluides : débit et relation de Bernoulli",
+        en: "Fluid Mechanics: Flow Continuity & Bernoulli's Theorem"
       },
       subtitle: {
-        fr: "Conservation du débit volumique $D_v = S v$, relation de Bernoulli (effet Venturi) et lunette afocale ($G = f'_1 / f'_2$)",
-        en: "Volume flow continuity $D_v = Sv$, Bernoulli's relation (Venturi effect) & afocal telescope ($G = f'_1 / f'_2$)"
+        fr: "Conservation du débit volumique $D_v = S v$, relation de Bernoulli, effet Venturi et vitesse de Torricelli",
+        en: "Volume flow continuity $D_v = Sv$, Bernoulli's relation, Venturi effect & Torricelli speed"
       },
-      diagram: "lunette",
+      diagram: "bernoulli",
       sections: [
         {
           title: {
-            fr: "1. Écoulement d'un fluide incompressible et lunette astronomique afocale",
-            en: "1. Incompressible Fluid Flow & Afocal Astronomical Telescope"
+            fr: "1. Écoulement stationnaire d'un fluide incompressible et effet Venturi",
+            en: "1. Steady Incompressible Fluid Flow & Venturi Effect"
           },
           content: {
-            fr: "**Écoulement stationnaire d'un fluide parfait incompressible :**\n- **Conservation du débit volumique** : le long d'une canalisation de section $S$ où le fluide circule à la vitesse $v$ :\n$$D_v = S_1 v_1 = S_2 v_2 \\quad (\\text{en m}^3\\cdot\\text{s}^{-1}).$$\n- **Relation de Bernoulli** : entre deux points $A$ et $B$ d'une même ligne de courant :\n$$P_A + \\frac{1}{2}\\rho v_A^2 + \\rho g z_A = P_B + \\frac{1}{2}\\rho v_B^2 + \\rho g z_B.$$\n*Conséquence (effet Venturi) :* dans un rétrécissement horizontal ($z_A = z_B$, $S_2 < S_1$), la vitesse augmente ($v_2 > v_1$) donc la pression diminue ($P_2 < P_1$).\n\n**Lunette astronomique afocale :**\nElle associe deux lentilles minces convergentes : l'**objectif** $L_1$ (grande focale $f'_1$) et l'**oculaire** $L_2$ (petite focale $f'_2$), réglées en position **afocale** ($F'_1 = F_2$) pour que l'image finale d'un objet à l'infini soit à l'infini (observation sans fatigue).\n- **Encombrement** : $O_1 O_2 = f'_1 + f'_2$.\n- **Grossissement** (aux petits angles) :\n$$G = \\frac{\\theta'}{\\theta} = \\frac{f'_1}{f'_2} > 1.$$",
-            en: "**Steady incompressible ideal fluid flow:**\n- **Continuity:** $D_v = S_1 v_1 = S_2 v_2$.\n- **Bernoulli's relation:** $P_A + \\frac{1}{2}\\rho v_A^2 + \\rho g z_A = P_B + \\frac{1}{2}\\rho v_B^2 + \\rho g z_B$. In a horizontal constriction ($S_2 < S_1$), velocity increases and pressure drops (**Venturi effect**).\n\n**Afocal astronomical telescope:**\nObjective $L_1$ ($f'_1$) and eyepiece $L_2$ ($f'_2$) satisfy $F'_1 = F_2$ (length $O_1 O_2 = f'_1 + f'_2$) with angular magnification:\n$$G = \\frac{\\theta'}{\\theta} = \\frac{f'_1}{f'_2}.$$"
+            fr: "**Écoulement stationnaire d'un fluide parfait incompressible :**\n- **Conservation du débit volumique** : le long d'une canalisation de section $S$ où le fluide circule à la vitesse $v$ :\n$$D_v = S_1 v_1 = S_2 v_2 \\quad (\\text{en m}^3\\cdot\\text{s}^{-1}).$$\n- **Relation de Bernoulli** : entre deux points $A$ et $B$ d'une même ligne de courant :\n$$P_A + \\frac{1}{2}\\rho v_A^2 + \\rho g z_A = P_B + \\frac{1}{2}\\rho v_B^2 + \\rho g z_B.$$\n*Conséquences majeures :*\n- **Effet Venturi** : dans un rétrécissement horizontal ($z_A = z_B$, $S_2 < S_1$), la vitesse augmente ($v_2 > v_1$) donc la pression statique diminue ($P_2 < P_1$).\n- **Formule de Torricelli** : vidange d'un grand réservoir percé à une profondeur $h$ : $v = \\sqrt{2gh}$.",
+            en: "**Steady incompressible ideal flow:** Continuity $D_v = S_1 v_1 = S_2 v_2$ and Bernoulli $P + \\frac{1}{2}\\rho v^2 + \\rho g z = \\text{const}$, yielding the Venturi pressure drop and Torricelli's exit speed $v = \\sqrt{2gh}$."
           },
           tip: {
             fr: "Pour la formule de Torricelli (vidange d'un réservoir percé à la profondeur $h$ sous la surface libre), Bernoulli donne immédiatement $v = \\sqrt{2gh}$ !",
@@ -878,23 +878,23 @@ window.CurriculumPCExt_V13 = [
     chapter: {
       id: "pc-pc-chimie-quant-cin",
       title: {
-        fr: "Chimie quantique (CLOA), orbitales moléculaires et cinétique (AEQS)",
-        en: "Quantum Chemistry (LCAO-MO) & Chemical Kinetics (SSA)"
+        fr: "Chimie quantique (CLOA) et orbitales moléculaires",
+        en: "Quantum Chemistry (LCAO) & Molecular Orbitals"
       },
       subtitle: {
-        fr: "Combinaison linéaire d'orbitales atomiques, indice de liaison $I_L$, orbitales frontières (HO/BV), loi d'Arrhenius et AEQS",
-        en: "LCAO molecular orbitals, bond order $I_L$, frontier orbitals (HOMO/LUMO), Arrhenius law & Steady-State Approximation"
+        fr: "Combinaison linéaire d'orbitales atomiques, diagrammes OM ($\\text{O}_2, \\text{N}_2$), indice de liaison $I_L$ et orbitales frontières (HO/BV)",
+        en: "LCAO molecular orbitals, MO diagrams ($\\text{O}_2, \\text{N}_2$), bond order $I_L$ & frontier orbitals (HOMO/LUMO)"
       },
-      diagram: "cinetique",
+      diagram: "atome",
       sections: [
         {
           title: {
-            fr: "1. Orbitales moléculaires (CLOA), indice de liaison et cinétique complexe (AEQS)",
-            en: "1. Molecular Orbitals (LCAO), Bond Order & Complex Kinetics (SSA)"
+            fr: "1. Méthode CLOA, diagrammes d'orbitales moléculaires et orbitales frontières",
+            en: "1. LCAO Method, Molecular Orbital Diagrams & Frontier Orbitals"
           },
           content: {
-            fr: "**Méthode CLOA (Orbitales Moléculaires) :**\nL'interaction de $2$ orbitales atomiques (OA) de même symétrie et d'énergies voisines donne $1$ orbitale moléculaire (OM) **liante** ($\\sigma$ ou $\\pi$, d'énergie plus basse) et $1$ OM **antiliante** ($\\sigma^*$ ou $\\pi^*$, d'énergie plus haute).\n- **Indice de liaison** :\n$$I_L = \\frac{n_{\\text{liants}} - n_{\\text{antiliants}}}{2}.$$\nExemples : $\\text{H}_2$ ($I_L = 1$), $\\text{He}_2$ ($I_L = 0$, instable), $\\text{O}_2$ ($I_L = 2$, **paramagnétique** avec 2 électrons célibataires dans $\\pi^*$), $\\text{N}_2$ ($I_L = 3$).\n- **Orbitales frontières** : la **HO** (Haute Occupée / HOMO, nucléophile) d'une molécule interagit préférentiellement avec la **BV** (Basse Vacante / LUMO, électrophile) de l'autre.\n\n**Cinétique en mécanisme complexe :**\n- **Loi d'Arrhenius** : $k(T) = A\\exp\\left(-\\frac{E_a}{RT}\\right)$.\n- **Approximation de l'État Quasi-Stationnaire (AEQS)** : pour tout **intermédiaire réactionnel** très réactif $I$ (radical, carbocation), sa concentration reste très faible et quasi-constante :\n$$\\frac{d[I]}{dt} \\approx 0.$$\nElle permet d'exprimer $[I]$ en fonction des réactifs et d'établir la loi de vitesse globale (ex : mécanisme de Lindemann ou réactions en chaîne).",
-            en: "**LCAO Molecular Orbitals:**\nCombining 2 atomic orbitals of matching symmetry gives 1 bonding ($\\sigma/\\pi$) and 1 antibonding ($\\sigma^*/\\pi^*$) MO.\n- **Bond order:** $I_L = \\frac{n_b - n_a}{2}$ ($\\text{H}_2: 1$, $\\text{O}_2: 2$ paramagnetic, $\\text{N}_2: 3$).\n- **Frontier MOs:** HOMO (nucleophile) interacts with LUMO (electrophile).\n\n**Complex kinetics:**\n- **Arrhenius law:** $k(T) = A e^{-E_a/(RT)}$.\n- **Steady-State Approximation (SSA):** for a reactive intermediate $I$, $\\frac{d[I]}{dt} \\approx 0$, yielding the overall rate law."
+            fr: "**Méthode CLOA (Orbitales Moléculaires) :**\nL'interaction de $2$ orbitales atomiques (OA) de même symétrie et d'énergies voisines donne $1$ orbitale moléculaire (OM) **liante** ($\\sigma$ ou $\\pi$, d'énergie plus basse) et $1$ OM **antiliante** ($\\sigma^*$ ou $\\pi^*$, d'énergie plus haute).\n- **Indice de liaison** :\n$$I_L = \\frac{n_{\\text{liants}} - n_{\\text{antiliants}}}{2}.$$\nExemples : $\\text{H}_2$ ($I_L = 1$), $\\text{He}_2$ ($I_L = 0$, instable), $\\text{O}_2$ ($I_L = 2$, **paramagnétique** avec 2 électrons célibataires dans $\\pi^*$), $\\text{N}_2$ ($I_L = 3$).\n- **Orbitales frontières** : la **HO** (Haute Occupée / HOMO, nucléophile) d'une molécule interagit préférentiellement avec la **BV** (Basse Vacante / LUMO, électrophile) de l'autre.",
+            en: "**LCAO Molecular Orbitals:** Combining 2 atomic orbitals of matching symmetry gives 1 bonding ($\\sigma/\\pi$) and 1 antibonding ($\\sigma^*/\\pi^*$) MO. Bond order $I_L = (n_b - n_a)/2$ ($\\text{O}_2: 2$ paramagnetic, $\\text{N}_2: 3$). Frontier HOMO/LUMO interactions govern reactivity."
           },
           tip: {
             fr: "Pour le dioxygène $\\text{O}_2$ ($12$ électrons de valence), la théorie de Lewis prévoit à tort une molécule diamagnétique, alors que le diagramme OM explique brillamment son **paramagnétisme** (2 électrons non appariés dans $\\pi_x^*, \\pi_y^*$ par règle de Hund) !",
@@ -950,23 +950,23 @@ window.CurriculumPCExt_V13 = [
     chapter: {
       id: "pc-pc-acoustique-corps-noir",
       title: {
-        fr: "Ondes mécaniques, acoustique et rayonnement du corps noir",
-        en: "Mechanical Waves, Acoustics & Blackbody Radiation"
+        fr: "Ondes mécaniques et acoustiques (corde, fluide et impédance)",
+        en: "Mechanical & Acoustic Waves (String, Fluid & Impedance)"
       },
       subtitle: {
-        fr: "Ondes sur corde/fluide, impédance $Z = \\rho_0 c_s$, loi de Stefan-Boltzmann ($M = \\sigma T^4$) et loi de Wien ($\\lambda_{\\max} T = \\text{cte}$)",
-        en: "String/fluid waves, acoustic impedance $Z = \\rho_0 c_s$, Stefan-Boltzmann law ($M = \\sigma T^4$) & Wien's law"
+        fr: "Équation de d'Alembert, corde vibrante ($c = \\sqrt{T_0/\\mu}$), ondes sonores ($Z = \\rho_0 c_s$) et coefficient de réflexion $R$",
+        en: "d'Alembert wave equation, vibrating string ($c = \\sqrt{T_0/\\mu}$), sound impedance & reflectance $R$"
       },
-      diagram: "photoelectrique",
+      diagram: "corde-stationnaire",
       sections: [
         {
           title: {
-            fr: "1. Ondes acoustiques et rayonnement thermique d'équilibre (corps noir)",
-            en: "1. Acoustic Waves & Thermal Equilibrium Radiation (Blackbody)"
+            fr: "1. Propagation des ondes mécaniques sur corde et ondes acoustiques",
+            en: "1. String Waves & Acoustic Wave Propagation"
           },
           content: {
-            fr: "**Ondes mécaniques et acoustiques :**\n- Sur une corde tendue ($T_0$, masse linéique $\\mu$) : célérité $c = \\sqrt{T_0 / \\mu}$ et impédance $Z_c = \\sqrt{\\mu T_0}$.\n- Dans un fluide : onde longitudinale de célérité $c_s = \\frac{1}{\\sqrt{\\rho_0 \\chi_S}}$, d'impédance $Z = \\rho_0 c_s$, avec $R = \\left(\\frac{Z_2 - Z_1}{Z_2 + Z_1}\\right)^2$.\n\n**Rayonnement du corps noir (loi de Planck, Stefan et Wien) :**\nUn **corps noir** est un absorbeur parfait ($\\alpha = 1$) dont le rayonnement à l'équilibre thermique à la température $T$ ne dépend que de $T$ :\n- **Loi de Stefan-Boltzmann** : la puissance rayonnée par unité de surface (émittance $M$) vaut :\n$$M = \\sigma T^4 \\qquad \\text{avec } \\sigma = 5{,}67 \\times 10^{-8}\\text{ W}\\cdot\\text{m}^{-2}\\cdot\\text{K}^{-4}.$$\nLa densité volumique d'énergie électromagnétique dans une cavité vaut $u_{\\text{em}} = \\frac{4\\sigma}{c} T^4$.\n- **Loi du déplacement de Wien** : la longueur d'onde du maximum d'émission vérifie :\n$$\\lambda_{\\max} \\cdot T = 2{,}898 \\times 10^{-3}\\text{ m}\\cdot\\text{K} \\approx 2900\\,\\mu\\text{m}\\cdot\\text{K}.$$\n*Application (bilan radiatif planétaire) :* $\\pi R^2 (1 - A) \\Phi_{\\text{sol}} = 4\\pi R^2 \\sigma T_{\\text{éq}}^4$.",
-            en: "**Mechanical & acoustic waves:**\nString speed $c = \\sqrt{T_0 / \\mu}$, fluid sound speed $c_s = 1/\\sqrt{\\rho_0 \\chi_S}$, impedance $Z = \\rho_0 c_s$.\n\n**Blackbody radiation:**\n- **Stefan-Boltzmann law:** emitted power per unit area $M = \\sigma T^4$ ($\\sigma = 5.67 \\times 10^{-8}\\text{ W}\\cdot\\text{m}^{-2}\\cdot\\text{K}^{-4}$).\n- **Wien's displacement law:** $\\lambda_{\\max} T \\approx 2.90 \\times 10^{-3}\\text{ m}\\cdot\\text{K} = 2900\\,\\mu\\text{m}\\cdot\\text{K}$."
+            fr: "**Ondes transversales sur une corde vibrante :**\nUne corde de tension $T_0$ et de masse linéique $\\mu$ obéit à l'équation de d'Alembert avec une célérité $c = \\sqrt{T_0 / \\mu}$ et une impédance $Z_c = \\sqrt{\\mu T_0}$. Entre deux extrémités fixes de longueur $L$, les modes propres ont pour fréquences $f_n = n\\frac{c}{2L}$.\n\n**Ondes acoustiques dans un fluide :**\nOnde longitudinale de célérité $c_s = \\frac{1}{\\sqrt{\\rho_0 \\chi_S}} = \\sqrt{\\frac{\\gamma RT}{M}}$, d'impédance acoustique $Z = \\rho_0 c_s$ et d'intensité $I = \\frac{p_0^2}{2Z}$. À une interface entre $Z_1$ et $Z_2$, le coefficient de réflexion en puissance vaut $R = \\left(\\frac{Z_2 - Z_1}{Z_2 + Z_1}\\right)^2$ et $T = 1 - R$.",
+            en: "**String & acoustic waves:** String speed $c = \\sqrt{T_0 / \\mu}$, modes $f_n = nc/(2L)$. Fluid sound speed $c_s = 1/\\sqrt{\\rho_0 \\chi_S}$, impedance $Z = \\rho_0 c_s$, interface reflectance $R = ((Z_2 - Z_1)/(Z_2 + Z_1))^2$."
           },
           tip: {
             fr: "La dépendance en **$T^4$** de la loi de Stefan est spectaculaire : si la température absolue d'un corps noir double ($\\times 2$), sa puissance rayonnée est multipliée par **$2^4 = 16$** !",
@@ -1022,23 +1022,23 @@ window.CurriculumPCExt_V13 = [
     chapter: {
       id: "psi-pc-gauss-ampere",
       title: {
-        fr: "Électrostatique (Gauss), magnétostatique (Ampère) et effet de peau",
-        en: "Electrostatics (Gauss), Magnetostatics (Ampère) & Skin Effect"
+        fr: "Électrostatique (Gauss) et magnétostatique (Ampère)",
+        en: "Electrostatics (Gauss) & Magnetostatics (Ampère)"
       },
       subtitle: {
-        fr: "Symétries, théorème de Gauss, théorème d'Ampère (solénoïde, câble coaxial), inductance $L$ et épaisseur de peau $\\delta$",
-        en: "Symmetries, Gauss's & Ampère's laws (solenoid, coaxial cable), inductance $L$ & skin depth $\\delta$"
+        fr: "Symétries, théorème de Gauss, théorème d'Ampère (fil, solénoïde, câble coaxial), capacité $C$ et inductance $L$",
+        en: "Symmetries, Gauss's & Ampère's laws (wire, solenoid, coaxial cable), capacitance $C$ & inductance $L$"
       },
       diagram: "gauss",
       sections: [
         {
           title: {
-            fr: "1. Théorèmes de Gauss et d'Ampère, énergie magnétique et effet de peau",
-            en: "1. Gauss's & Ampère's Theorems, Magnetic Energy & Skin Depth"
+            fr: "1. Théorèmes de Gauss et d'Ampère, symétries et énergie électromagnétique",
+            en: "1. Gauss's & Ampère's Theorems, Symmetries & Field Energy"
           },
           content: {
-            fr: "**Théorème de Gauss (électrostatique) :**\nLe flux du champ $\\vec{E}$ à travers toute surface fermée $\\Sigma$ vaut :\n$$\\oiint_\\Sigma \\vec{E}\\cdot d\\vec{S} = \\frac{Q_{\\text{int}}}{\\varepsilon_0}.$$\n*Condensateur plan ($S, e$) :* $E = \\frac{\\sigma}{\\varepsilon_0}$ entre les armatures, capacité $C = \\frac{\\varepsilon_0 S}{e}$ et densité d'énergie $u_e = \\frac{1}{2}\\varepsilon_0 E^2$.\n\n**Théorème d'Ampère (magnétostatique) :**\nLa circulation de $\\vec{B}$ le long d'un contour fermé orienté $\\mathcal{C}$ vaut :\n$$\\oint_{\\mathcal{C}} \\vec{B}\\cdot d\\vec{\\ell} = \\mu_0 I_{\\text{enlacé}}.$$\n- **Fil rectiligne infini** : $B(r) = \\frac{\\mu_0 I}{2\\pi r}$ (orthoradial).\n- **Solénoïde infini** ($n$ spires/m) : $B = \\mu_0 n I$ à l'intérieur, $0$ à l'extérieur ; inductance propre $L = \\mu_0 n^2 \\mathcal{V}$ et densité d'énergie $u_m = \\frac{B^2}{2\\mu_0}$.\n\n**Effet de peau dans un conducteur ohmique ($\\gamma$) en régime sinusoïdal ($\\omega$) :**\nLes courants de haute fréquence se concentrent près de la surface sur l'**épaisseur de peau** :\n$$\\delta = \\sqrt{\\frac{2}{\\mu_0 \\gamma \\omega}} = \\frac{1}{\\sqrt{\\pi \\mu_0 \\gamma f}}.$$",
-            en: "**Gauss's law:** $\\oiint \\vec{E}\\cdot d\\vec{S} = Q_{\\text{int}}/\\varepsilon_0$ (parallel-plate capacitance $C = \\varepsilon_0 S/e$, energy density $u_e = \\frac{1}{2}\\varepsilon_0 E^2$).\n\n**Ampère's law:** $\\oint \\vec{B}\\cdot d\\vec{\\ell} = \\mu_0 I_{\\text{enc}}$. Infinite wire $B = \\frac{\\mu_0 I}{2\\pi r}$; infinite solenoid $B = \\mu_0 n I$, inductance $L = \\mu_0 n^2 \\mathcal{V}$, $u_m = B^2/(2\\mu_0)$.\n\n**Skin effect:** AC currents decay exponentially with skin depth $\\delta = \\sqrt{\\frac{2}{\\mu_0 \\gamma \\omega}}$."
+            fr: "**Théorème de Gauss (électrostatique) :**\nLe flux du champ $\\vec{E}$ à travers toute surface fermée $\\Sigma$ vaut :\n$$\\oiint_\\Sigma \\vec{E}\\cdot d\\vec{S} = \\frac{Q_{\\text{int}}}{\\varepsilon_0}.$$\n*Condensateur plan ($S, e$) :* $E = \\frac{\\sigma}{\\varepsilon_0}$ entre les armatures, capacité $C = \\frac{\\varepsilon_0 S}{e}$ et densité d'énergie $u_e = \\frac{1}{2}\\varepsilon_0 E^2$.\n\n**Théorème d'Ampère (magnétostatique) :**\nLa circulation de $\\vec{B}$ le long d'un contour fermé orienté $\\mathcal{C}$ vaut :\n$$\\oint_{\\mathcal{C}} \\vec{B}\\cdot d\\vec{\\ell} = \\mu_0 I_{\\text{enlacé}}.$$\n- **Fil rectiligne infini** : $B(r) = \\frac{\\mu_0 I}{2\\pi r}$ (orthoradial).\n- **Solénoïde infini** ($n$ spires/m) : $B = \\mu_0 n I$ à l'intérieur, $0$ à l'extérieur ; inductance propre $L = \\mu_0 n^2 \\mathcal{V}$ et densité d'énergie $u_m = \\frac{B^2}{2\\mu_0}$.",
+            en: "**Gauss's law:** $\\oiint \\vec{E}\\cdot d\\vec{S} = Q_{\\text{int}}/\\varepsilon_0$ (parallel-plate capacitance $C = \\varepsilon_0 S/e$, $u_e = \\frac{1}{2}\\varepsilon_0 E^2$). **Ampère's law:** $\\oint \\vec{B}\\cdot d\\vec{\\ell} = \\mu_0 I_{\\text{enc}}$ (infinite wire $B = \\frac{\\mu_0 I}{2\\pi r}$, solenoid $B = \\mu_0 n I$, $L = \\mu_0 n^2 \\mathcal{V}$, $u_m = B^2/(2\\mu_0)$)."
           },
           tip: {
             fr: "Avant d'appliquer Gauss ou Ampère, commence **toujours** par l'étude des **invariances** (dépendance spatiale) et des **plans de symétrie / antisymétrie** (direction de $\\vec{E}$ ou $\\vec{B}$) : c'est la moitié des points en concours PSI !",
@@ -1090,23 +1090,23 @@ window.CurriculumPCExt_V13 = [
     chapter: {
       id: "psi-pc-diffusion-ferro",
       title: {
-        fr: "Diffusion thermique (Fourier), convection et ferromagnétisme",
-        en: "Thermal Diffusion (Fourier), Convection & Ferromagnetism"
+        fr: "Transferts thermiques : diffusion (Fourier) et convection",
+        en: "Heat Transfer: Diffusion (Fourier) & Convection"
       },
       subtitle: {
-        fr: "Équation de la chaleur $\\partial_t T = D\\Delta T$, résistances thermiques (conduction + loi de Newton), circuit magnétique (Hopkinson) et transformateur",
-        en: "Heat equation $\\partial_t T = D\\Delta T$, thermal resistances (conduction + Newton cooling), magnetic circuits & transformers"
+        fr: "Loi de Fourier, équation de la chaleur $\\partial_t T = D\\Delta T$, diffusivité $D$ et résistances thermiques (conduction + Newton)",
+        en: "Fourier's law, heat equation $\\partial_t T = D\\Delta T$, thermal diffusivity $D$ & thermal resistances"
       },
       diagram: "fourier",
       sections: [
         {
           title: {
-            fr: "1. Transferts thermiques (Fourier, Newton) et milieux ferromagnétiques (circuit magnétique)",
-            en: "1. Heat Transfer (Fourier & Newton) & Ferromagnetic Circuits"
+            fr: "1. Diffusion thermique (Fourier), équation de la chaleur et convection (Newton)",
+            en: "1. Thermal Diffusion (Fourier), Heat Equation & Convection (Newton)"
           },
           content: {
-            fr: "**Diffusion thermique et convection :**\n- **Loi de Fourier** : $\\vec{j}_{\\text{th}} = -\\lambda \\vec{\\nabla} T$, conduisant à l'équation de la diffusion thermique (sans source) :\n$$\\frac{\\partial T}{\\partial t} = D \\Delta T \\qquad \\text{avec } D = \\frac{\\lambda}{\\rho c} \\; (\\text{diffusivité thermique, en m}^2\\cdot\\text{s}^{-1}).$$\nTemps caractéristique de diffusion sur une longueur $L$ : $\\tau \\sim \\frac{L^2}{D}$.\n- **Résistances thermiques en régime stationnaire** ($\\Phi = \\frac{T_1 - T_2}{R_{\\text{th}}}$) : mur plan $R_{\\text{cond}} = \\frac{e}{\\lambda S}$, convection de Newton ($\\varphi = h(T_p - T_\\infty)$) $R_{\\text{conv}} = \\frac{1}{h S}$. En série, $R_{\\text{eq}} = R_1 + R_2$.\n\n**Ferromagnétisme et circuits magnétiques (PSI) :**\nLes matériaux ferromagnétiques doux (fer, acier au silicium) canalisent le flux magnétique ($\\mu_r \\gg 1$, cycle d'hystérésis étroit minimisant les pertes fer). Dans un circuit magnétique de réluctance $\\mathcal{R} = \\frac{\\ell}{\\mu_0 \\mu_r S}$ (et d'entrefer $\\mathcal{R}_e = \\frac{e}{\\mu_0 S}$) :\n$$\\text{Loi d'Hopkinson : } \\mathcal{R}_{\\text{tot}} \\Phi = N I \\qquad \\text{et} \\qquad L = \\frac{N^2}{\\mathcal{R}_{\\text{tot}}}.$$\n*Transformateur idéal ($N_1, N_2$ spires) :* $m = \\frac{u_2}{u_1} = \\frac{N_2}{N_1}$ et $\\frac{i_2}{i_1} = -\\frac{N_1}{N_2}$.",
-            en: "**Thermal diffusion & convection:**\nFourier's law $\\vec{j}_{\\text{th}} = -\\lambda \\vec{\\nabla} T$ yields $\\partial_t T = D\\Delta T$ ($D = \\lambda / (\\rho c)$, diffusion time $\\tau \\sim L^2/D$). Steady-state thermal resistances: $R_{\\text{cond}} = e/(\\lambda S)$ and $R_{\\text{conv}} = 1/(hS)$ add in series.\n\n**Ferromagnetic circuits & ideal transformer:**\nReluctance $\\mathcal{R} = \\ell / (\\mu_0 \\mu_r S)$ obeys **Hopkinson's law** $\\mathcal{R}_{\\text{tot}} \\Phi = NI$, giving inductance $L = N^2 / \\mathcal{R}_{\\text{tot}}$. Ideal transformer ratio: $m = u_2 / u_1 = N_2 / N_1$."
+            fr: "**Diffusion thermique (conduction) :**\n- **Loi de Fourier** : $\\vec{j}_{\\text{th}} = -\\lambda \\vec{\\nabla} T$, conduisant à l'équation de la diffusion thermique (sans source) :\n$$\\frac{\\partial T}{\\partial t} = D \\Delta T \\qquad \\text{avec } D = \\frac{\\lambda}{\\rho c} \\; (\\text{diffusivité thermique, en m}^2\\cdot\\text{s}^{-1}).$$\nTemps caractéristique de diffusion sur une longueur $L$ : $\\tau \\sim \\frac{L^2}{D}$.\n\n**Convection (loi de Newton) et résistances thermiques :**\nEn régime stationnaire 1D ($\\Phi = \\frac{T_1 - T_2}{R_{\\text{th}}}$) : mur plan $R_{\\text{cond}} = \\frac{e}{\\lambda S}$, convection ($\\varphi = h(T_p - T_\\infty)$) $R_{\\text{conv}} = \\frac{1}{h S}$. En série, $R_{\\text{eq}} = R_1 + R_2$.",
+            en: "**Thermal diffusion & convection:** Fourier's law $\\vec{j}_{\\text{th}} = -\\lambda \\vec{\\nabla} T$ yields $\\partial_t T = D\\Delta T$ ($D = \\lambda/(\\rho c)$, $\\tau \\sim L^2/D$). Steady-state resistances $R_{\\text{cond}} = e/(\\lambda S)$ and $R_{\\text{conv}} = 1/(hS)$ add in series."
           },
           tip: {
             fr: "Même un très mince entrefer d'air ($\\mu_r = 1$) domine souvent la réluctance totale d'un circuit en fer ($\\mu_r \\sim 10^3$), car $\\mathcal{R}_{\\text{entrefer}} = \\frac{e}{\\mu_0 S}$ n'est pas divisé par $\\mu_r$ !",

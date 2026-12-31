@@ -10,7 +10,8 @@ window.CurriculumAPI = (function() {
     ...(window.CurriculumPCExt_Lycee || []),
     ...(window.CurriculumPCExt_PrepaSup || []),
     ...(window.CurriculumPCExt_PrepaSpe || []),
-    ...(window.CurriculumPCExt_V13 || [])
+    ...(window.CurriculumPCExt_V13 || []),
+    ...(window.CurriculumPCExt_V14 || [])
   ];
   for (const entry of allExtEntries) {
     const targetYear = years.find((y) => y.id === entry.yearId);
