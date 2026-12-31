@@ -286,19 +286,88 @@ window.DemonstrationsAPI = (function() {
         ],
         qed: { fr: "Si la plaque est un auget Pelton qui renvoie le jet en sens inverse ($v_{s,x} = -v$), la force double : $2 D_m v$ ! $\\square$", en: "A Pelton bucket reversing the jet doubles the thrust to $2 D_m v$! $\\square$" }
       }
+    ],
+
+    // Flagship derivations for extended Terminale Spé & Prépa Physique-Chimie chapters
+    "term-pc-nucleaire": [
+      {
+        title: { fr: "Loi de décroissance radioactive $N(t) = N_0 e^{-\\lambda t}$ et $t_{1/2} = \\frac{\\ln 2}{\\lambda}$", en: "Radioactive Decay Law & Half-Life" },
+        tag: { fr: "Exigible Bac", en: "Required Derivation" },
+        statement: { fr: "Le nombre moyen $N(t)$ de noyaux radioactifs suit $\\frac{dN}{dt} + \\lambda N = 0$, d'où $N(t) = N_0 e^{-\\lambda t}$ et $t_{1/2} = \\frac{\\ln 2}{\\lambda}$.", en: "From $dN/dt = -\\lambda N$, derive $N(t) = N_0 e^{-\\lambda t}$ and $t_{1/2} = \\ln(2)/\\lambda$." },
+        keyIdea: { fr: "Traduire la probabilité constante de désintégration $dN = -\\lambda N\\,dt$, intégrer puis résoudre $N(t_{1/2}) = N_0 / 2$.", en: "Integrate $dN/N = -\\lambda\\,dt$ and solve $N(t_{1/2}) = N_0 / 2$." },
+        steps: [
+          { title: { fr: "Équation différentielle", en: "Differential equation" }, detail: { fr: "Pendant $dt$, le nombre de désintégrations est $-dN = \\lambda N\\,dt \\implies \\frac{dN}{dt} + \\lambda N = 0$.", en: "$dN/dt + \\lambda N = 0$." } },
+          { title: { fr: "Solution et demi-vie $t_{1/2}$", en: "Solution and half-life" }, detail: { fr: "$N(t) = N_0 e^{-\\lambda t}$. Puis $N(t_{1/2}) = \\frac{N_0}{2} \\iff e^{-\\lambda t_{1/2}} = \\frac{1}{2} \\iff t_{1/2} = \\frac{\\ln 2}{\\lambda}$.", en: "$N(t) = N_0 e^{-\\lambda t}$ and $t_{1/2} = \\ln(2)/\\lambda$." } }
+        ],
+        qed: { fr: "L'activité $A(t) = \\lambda N(t) = A_0 e^{-\\lambda t}$ suit la même décroissance exponentielle. $\\square$", en: "Activity follows the same exponential decay. $\\square$" }
+      }
+    ],
+    "mp-pc-optique-ond": [
+      {
+        title: { fr: "Différence de marche d'un interféromètre de Michelson en lame d'air ($\\delta = 2 e \\cos i$)", en: "Michelson Interferometer Air-Slab Optical Path Difference" },
+        tag: { fr: "Exigible Concours MP/PC", en: "Core CPGE Derivation" },
+        statement: { fr: "Pour un Michelson réglé en lame d'air d'épaisseur $e$ éclairé sous incidence $i$, la différence de marche entre les deux rayons émergents vaut $\\delta = 2 e \\cos i$.", en: "Prove $\\delta = 2 e \\cos i$ for a Michelson interferometer in air-slab configuration." },
+        keyIdea: { fr: "Remplacer un miroir par son image $M'_2$ par la séparatrice : les deux rayons se réfléchissent sur deux plans parallèles distants de $e$.", en: "Replace $M_2$ by its mirror image $M'_2$ parallel to $M_1$ at distance $e$." },
+        steps: [
+          { title: { fr: "Calcul géométrique du retard", en: "Geometric path difference" }, detail: { fr: "Le rayon réfléchi sur le plan arrière parcourt un aller-retour oblique $\\frac{2e}{\\cos i}$, tandis que le rayon avant parcourt $2e\\tan i \\sin i$ jusqu'au même plan d'onde.", en: "$\\delta = \\frac{2e}{\\cos i} - 2e\\tan i\\sin i$." } },
+          { title: { fr: "Factoriser par $2e/\\cos i$", en: "Simplify trig identity" }, detail: { fr: "$\\delta = \\frac{2e}{\\cos i}(1 - \\sin^2 i) = \\frac{2e\\cos^2 i}{\\cos i} = 2 e \\cos i$.", en: "$\\delta = 2e(1-\\sin^2 i)/\\cos i = 2e\\cos i$." } }
+        ],
+        qed: { fr: "Les franges d'égale inclinaison sont des anneaux concentriques localisés à l'infini. $\\square$", en: "Equal-inclination fringes form concentric rings at infinity. $\\square$" }
+      }
+    ],
+    "mp-pc-electro-magneto": [
+      {
+        title: { fr: "Champ électrostatique d'un fil infini uniformément chargé (théorème de Gauss)", en: "Electric Field of an Infinite Charged Wire via Gauss's Law" },
+        tag: { fr: "Exigible Concours MP/PC/PSI", en: "Core CPGE Derivation" },
+        statement: { fr: "Un fil rectiligne infini de densité linéique $\\lambda$ crée à la distance $r$ le champ $\\vec{E}(r) = \\frac{\\lambda}{2\\pi \\varepsilon_0 r}\\,\\vec{u}_r$.", en: "Prove $\\vec{E}(r) = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}\\vec{u}_r$ using Gauss's law." },
+        keyIdea: { fr: "Exploiter les invariances cylindriques ($\\vec{E} = E(r)\\vec{u}_r$) et appliquer Gauss sur un cylindre coaxial de rayon $r$ et hauteur $h$.", en: "Use cylindrical symmetry and apply Gauss's law to a coaxial cylinder of radius $r$ and height $h$." },
+        steps: [
+          { title: { fr: "Symétries et invariances", en: "Symmetry & invariance" }, detail: { fr: "Tout plan contenant le fil et tout plan orthogonal au fil sont plans de symétrie, donc $\\vec{E} = E(r)\\vec{u}_r$.", en: "$\\vec{E} = E(r)\\vec{u}_r$." } },
+          { title: { fr: "Flux sur le cylindre de Gauss", en: "Flux through Gaussian cylinder" }, detail: { fr: "Le flux à travers les bases est nul ; sur la paroi latérale, $\\Phi = E(r) \\cdot 2\\pi r h = \\frac{Q_{\\text{int}}}{\\varepsilon_0} = \\frac{\\lambda h}{\\varepsilon_0}$.", en: "$E(r) \\cdot 2\\pi r h = \\lambda h / \\varepsilon_0$." } }
+        ],
+        qed: { fr: "En simplifiant par $h$, $\\vec{E}(r) = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}\\,\\vec{u}_r$. $\\square$", en: "Hence $\\vec{E}(r) = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}\\vec{u}_r$. $\\square$" }
+      }
     ]
   };
-
-  function hasDemonstrations(chapterId) {
-    return Array.isArray(PROOFS[chapterId]) && PROOFS[chapterId].length > 0;
-  }
 
   function isProofEligibleYear(yearId) {
     return yearId === "terminale" || ["mpsi", "pcsi", "mp", "pc", "psi"].includes(yearId);
   }
 
+  function buildAutoProof(chapter) {
+    const sec = chapter.sections && chapter.sections[0];
+    const ex = sec && sec.example;
+    if (!sec || !ex || !ex.steps) return [];
+    return [
+      {
+        title: {
+          fr: `Démonstration / Établissement type — ${chapter.title.fr}`,
+          en: `Core Derivation — ${chapter.title.en}`
+        },
+        tag: { fr: "Exigible Khôlle / DS", en: "Required Derivation" },
+        statement: ex.problem,
+        keyIdea: sec.tip || chapter.subtitle,
+        steps: ex.steps,
+        qed: ex.conclusion || { fr: "Loi établie rigoureusement. $\\square$", en: "Law rigorously derived. $\\square$" }
+      }
+    ];
+  }
+
+  function hasDemonstrations(chapterId) {
+    if (Array.isArray(PROOFS[chapterId]) && PROOFS[chapterId].length > 0) return true;
+    if (!window.CurriculumAPI) return false;
+    const ch = window.CurriculumAPI.getChapter(chapterId);
+    return !!(ch && ch.id === chapterId && isProofEligibleYear(ch.yearId));
+  }
+
   function getChapterDemonstrations(chapterId) {
-    return PROOFS[chapterId] || [];
+    if (Array.isArray(PROOFS[chapterId]) && PROOFS[chapterId].length > 0) {
+      return PROOFS[chapterId];
+    }
+    if (!window.CurriculumAPI) return [];
+    const ch = window.CurriculumAPI.getChapter(chapterId);
+    if (!ch || ch.id !== chapterId || !isProofEligibleYear(ch.yearId)) return [];
+    return buildAutoProof(ch);
   }
 
   return {

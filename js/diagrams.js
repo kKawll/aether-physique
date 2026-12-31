@@ -838,6 +838,400 @@ window.DiagramAPI = (function() {
         <circle cx="235" cy="145" r="4.5" fill="#f59e0b"/>
         <text x="235" y="210" text-anchor="middle" fill="#f59e0b" font-size="13" font-weight="800">z = δ (E₀ / e)</text>
       `)
+    },
+
+    // 31. Géométrie VSEPR & polarité (H2O)
+    "vsepr": {
+      title: { fr: "Géométrie VSEPR et polarité de la molécule d'eau ($\\text{H}_2\\text{O}$)", en: "VSEPR Geometry & Polarity of Water ($\\text{H}_2\\text{O}$)" },
+      caption: { fr: "Molécule $\\text{AX}_2\\text{E}_2$ coudée ($104{,}5^\\circ$) : les barycentres $G_-$ et $G_+$ ne coïncident pas, donc le moment dipolaire $\\vec{p} \\neq \\vec{0}$.", en: "Bent $\\text{AX}_2\\text{E}_2$ geometry ($104.5^\\circ$): charge centers $G_-$ and $G_+$ do not coincide, giving a nonzero dipole $\\vec{p}$." },
+      svg: svgWrap(`
+        <!-- Doublets non liants (lobes violets) -->
+        <ellipse cx="145" cy="68" rx="22" ry="11" transform="rotate(-38 145 68)" fill="rgba(168,85,247,0.22)" stroke="#a855f7" stroke-width="1.8" stroke-dasharray="4 2"/>
+        <circle cx="136" cy="61" r="2.6" fill="#a855f7"/>
+        <circle cx="143" cy="56" r="2.6" fill="#a855f7"/>
+        <ellipse cx="225" cy="68" rx="22" ry="11" transform="rotate(38 225 68)" fill="rgba(168,85,247,0.22)" stroke="#a855f7" stroke-width="1.8" stroke-dasharray="4 2"/>
+        <circle cx="234" cy="61" r="2.6" fill="#a855f7"/>
+        <circle cx="227" cy="56" r="2.6" fill="#a855f7"/>
+        <text x="185" y="34" text-anchor="middle" fill="#a855f7" font-size="11.5" font-weight="700">2 doublets non liants (E₂)</text>
+        <!-- Liaisons O-H -->
+        <line x1="185" y1="100" x2="112" y2="162" stroke="currentColor" stroke-width="3.5"/>
+        <line x1="185" y1="100" x2="258" y2="162" stroke="currentColor" stroke-width="3.5"/>
+        <!-- Arc angle 104.5 deg -->
+        <path d="M 152 128 Q 185 150 218 128" fill="none" stroke="#f59e0b" stroke-width="2.2"/>
+        <text x="185" y="154" text-anchor="middle" fill="#f59e0b" font-size="12" font-weight="800">104,5°</text>
+        <!-- Atome O -->
+        <circle cx="185" cy="100" r="22" fill="rgba(244,63,94,0.28)" stroke="#f43f5e" stroke-width="2.4"/>
+        <text x="185" y="105" text-anchor="middle" fill="currentColor" font-size="15" font-weight="800">O</text>
+        <text x="185" y="72" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="800">2δ⁻ (G₋)</text>
+        <!-- Atomes H -->
+        <circle cx="112" cy="162" r="16" fill="rgba(56,189,248,0.25)" stroke="#38bdf8" stroke-width="2.2"/>
+        <text x="112" y="167" text-anchor="middle" fill="currentColor" font-size="13.5" font-weight="800">H</text>
+        <text x="82" y="172" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="800">δ⁺</text>
+        <circle cx="258" cy="162" r="16" fill="rgba(56,189,248,0.25)" stroke="#38bdf8" stroke-width="2.2"/>
+        <text x="258" y="167" text-anchor="middle" fill="currentColor" font-size="13.5" font-weight="800">H</text>
+        <text x="288" y="172" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="800">δ⁺</text>
+        <!-- Barycentre G+ et moment dipolaire p -->
+        <circle cx="185" cy="162" r="3.5" fill="#22c55e"/>
+        <text x="185" y="181" text-anchor="middle" fill="#22c55e" font-size="11" font-weight="700">G₊</text>
+        <line x1="185" y1="122" x2="185" y2="212" stroke="#22c55e" stroke-width="2.8" marker-end="url(#arr-green)"/>
+        <text x="200" y="206" fill="#22c55e" font-size="12.5" font-weight="800">p ≠ 0</text>
+        <!-- Encadre synthese -->
+        <rect x="330" y="48" width="205" height="136" rx="10" fill="rgba(56,189,248,0.10)" stroke="rgba(56,189,248,0.45)" stroke-width="1.6"/>
+        <text x="432" y="74" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="800">Type VSEPR : AX₂E₂</text>
+        <text x="432" y="98" text-anchor="middle" fill="currentColor" font-size="11.8">• Figure de répulsion : tétraèdre</text>
+        <text x="432" y="120" text-anchor="middle" fill="currentColor" font-size="11.8">• Géométrie réelle : coudée</text>
+        <text x="432" y="142" text-anchor="middle" fill="#f59e0b" font-size="11.8" font-weight="700">• Δχ(O−H) &gt; 0 : liaisons polarisées</text>
+        <text x="432" y="166" text-anchor="middle" fill="#22c55e" font-size="12" font-weight="800">G₋ ≠ G₊ ⇒ Molécule polaire</text>
+      `)
+    },
+
+    // 32. Décroissance radioactive N(t)
+    "radioactivite": {
+      title: { fr: "Loi de décroissance radioactive $N(t) = N_0 e^{-\\lambda t}$ et demi-vie $t_{1/2}$", en: "Radioactive Decay $N(t) = N_0 e^{-\\lambda t}$ & Half-Life $t_{1/2}$" },
+      caption: { fr: "À chaque durée $t_{1/2} = \\frac{\\ln 2}{\\lambda}$, le nombre de noyaux radioactifs est divisé par $2$ ($N_0/2$, puis $N_0/4$, $N_0/8\\dots$).", en: "Every half-life $t_{1/2} = \\ln(2)/\\lambda$, the remaining nuclei halve ($N_0/2$, $N_0/4$, $N_0/8\\dots$)." },
+      svg: svgWrap(`
+        <!-- Axes -->
+        <line x1="72" y1="192" x2="520" y2="192" stroke="currentColor" stroke-width="2" marker-end="url(#arr-txt)"/>
+        <line x1="72" y1="192" x2="72" y2="26" stroke="currentColor" stroke-width="2" marker-end="url(#arr-txt)"/>
+        <text x="526" y="196" fill="currentColor" font-size="12.5" font-weight="700">t</text>
+        <text x="56" y="34" text-anchor="end" fill="currentColor" font-size="12.5" font-weight="700">N(t)</text>
+        <!-- Tangente initiale (tau) -->
+        <line x1="72" y1="42" x2="225" y2="192" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="5 4"/>
+        <text x="225" y="210" text-anchor="middle" fill="#f59e0b" font-size="11.5" font-weight="700">τ = 1/λ</text>
+        <!-- Courbe exponentielle N(t) = N0 exp(-t/tau): (72,42) -> (178,117) -> (284,154.5) -> (390,173.3) -> (496,182.6) -->
+        <path d="M 72 42 C 115 84, 145 102, 178 117 C 218 135, 250 146, 284 155 C 330 166, 360 171, 390 174 C 430 179, 465 182, 500 184" fill="none" stroke="#38bdf8" stroke-width="3.2"/>
+        <!-- Reperes N0, N0/2, N0/4 -->
+        <text x="64" y="46" text-anchor="end" fill="currentColor" font-size="12" font-weight="800">N₀</text>
+        <line x1="72" y1="117" x2="178" y2="117" stroke="#22c55e" stroke-width="1.6" stroke-dasharray="4 3"/>
+        <line x1="178" y1="117" x2="178" y2="192" stroke="#22c55e" stroke-width="1.6" stroke-dasharray="4 3"/>
+        <circle cx="178" cy="117" r="4.8" fill="#22c55e"/>
+        <text x="64" y="121" text-anchor="end" fill="#22c55e" font-size="11.5" font-weight="700">N₀ / 2</text>
+        <text x="178" y="210" text-anchor="middle" fill="#22c55e" font-size="12" font-weight="800">t₁/₂</text>
+        <line x1="72" y1="155" x2="284" y2="155" stroke="#f43f5e" stroke-width="1.6" stroke-dasharray="4 3"/>
+        <line x1="284" y1="155" x2="284" y2="192" stroke="#f43f5e" stroke-width="1.6" stroke-dasharray="4 3"/>
+        <circle cx="284" cy="155" r="4.8" fill="#f43f5e"/>
+        <text x="64" y="159" text-anchor="end" fill="#f43f5e" font-size="11.5" font-weight="700">N₀ / 4</text>
+        <text x="284" y="210" text-anchor="middle" fill="#f43f5e" font-size="12" font-weight="800">2 t₁/₂</text>
+        <circle cx="390" cy="174" r="4" fill="#a855f7"/>
+        <text x="390" y="210" text-anchor="middle" fill="#a855f7" font-size="11.5" font-weight="700">3 t₁/₂</text>
+        <!-- Encadre formule -->
+        <rect x="310" y="38" width="215" height="74" rx="10" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="1.6"/>
+        <text x="417" y="62" text-anchor="middle" fill="#38bdf8" font-size="13.5" font-weight="800">N(t) = N₀ · exp(−λ t)</text>
+        <text x="417" y="83" text-anchor="middle" fill="#22c55e" font-size="12" font-weight="700">t₁/₂ = ln(2) / λ = τ · ln 2</text>
+        <text x="417" y="102" text-anchor="middle" fill="var(--text-secondary)" font-size="11">Activité A(t) = λ N(t) (en Bq)</text>
+      `)
+    },
+
+    // 33. Effet photoélectrique (Einstein)
+    "photoelectrique": {
+      title: { fr: "Effet photoélectrique : relation d'Einstein $h\\nu = W_s + E_{c,\\max}$", en: "Photoelectric Effect: Einstein Relation $h\\nu = W_s + E_{c,\\max}$" },
+      caption: { fr: "L'extraction d'électrons n'a lieu que si $\\nu > \\nu_0 = W_s / h$ ; au-delà, $E_{c,\\max}$ croît linéairement avec $\\nu$ de pente $h$.", en: "Electron emission requires $\\nu > \\nu_0 = W_s/h$; above threshold, $E_{c,\\max}$ grows linearly with slope $h$." },
+      svg: svgWrap(`
+        <!-- Panneau gauche : schema physique -->
+        <rect x="28" y="142" width="195" height="46" rx="6" fill="rgba(148,163,184,0.28)" stroke="currentColor" stroke-width="2"/>
+        <text x="125" y="170" text-anchor="middle" fill="currentColor" font-size="12.5" font-weight="800">Métal (travail d'extraction W_s)</text>
+        <!-- Photon incident -->
+        <path d="M 48 48 Q 60 36, 70 54 T 92 72 T 114 90" fill="none" stroke="#f59e0b" stroke-width="2.6"/>
+        <line x1="112" y1="88" x2="128" y2="136" stroke="#f59e0b" stroke-width="2.6" marker-end="url(#arr-warn)"/>
+        <text x="64" y="92" fill="#f59e0b" font-size="12.5" font-weight="800">Photon hν</text>
+        <!-- Electron ejecte -->
+        <line x1="138" y1="138" x2="195" y2="62" stroke="#38bdf8" stroke-width="2.8" marker-end="url(#arr-acc)"/>
+        <circle cx="198" cy="58" r="9" fill="#38bdf8"/>
+        <text x="198" y="62" text-anchor="middle" fill="#fff" font-size="10" font-weight="800">e⁻</text>
+        <text x="194" y="102" fill="#38bdf8" font-size="11.5" font-weight="800">E_c,max</text>
+        <text x="125" y="208" text-anchor="middle" fill="#22c55e" font-size="12" font-weight="700">hν = W_s + E_c,max</text>
+        <!-- Separateur -->
+        <line x1="252" y1="26" x2="252" y2="206" stroke="var(--text-secondary)" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+        <!-- Panneau droit : graphe Ec,max(nu) -->
+        <line x1="286" y1="150" x2="532" y2="150" stroke="currentColor" stroke-width="1.8" marker-end="url(#arr-txt)"/>
+        <line x1="286" y1="204" x2="286" y2="26" stroke="currentColor" stroke-width="1.8" marker-end="url(#arr-txt)"/>
+        <text x="536" y="154" fill="currentColor" font-size="12" font-weight="700">ν</text>
+        <text x="296" y="34" fill="currentColor" font-size="11.5" font-weight="700">E_c,max</text>
+        <!-- Extrapolation vers -Ws -->
+        <line x1="286" y1="194" x2="366" y2="150" stroke="#f43f5e" stroke-width="2" stroke-dasharray="4 3"/>
+        <circle cx="286" cy="194" r="3.5" fill="#f43f5e"/>
+        <text x="294" y="202" fill="#f43f5e" font-size="11.5" font-weight="700">−W_s</text>
+        <!-- Droite reelle au-dela de nu0 -->
+        <line x1="366" y1="150" x2="510" y2="48" stroke="#22c55e" stroke-width="3.2"/>
+        <circle cx="366" cy="150" r="4.8" fill="#f59e0b"/>
+        <text x="366" y="170" text-anchor="middle" fill="#f59e0b" font-size="12" font-weight="800">ν₀ = W_s / h</text>
+        <text x="466" y="114" fill="#22c55e" font-size="12" font-weight="800">Pente = h</text>
+        <text x="442" y="198" text-anchor="middle" fill="var(--text-secondary)" font-size="11">Pas d'émission si ν &lt; ν₀</text>
+      `)
+    },
+
+    // 34. Ondes stationnaires sur corde vibrante (modes propres)
+    "corde-stationnaire": {
+      title: { fr: "Ondes stationnaires et modes propres d'une corde vibrante ($n = 1, 2, 3$)", en: "Standing Waves & Normal Modes on a Vibrating String ($n = 1, 2, 3$)" },
+      caption: { fr: "Extrémités fixes ($x=0, L$) : $L = n\\frac{\\lambda_n}{2}$ et fréquences propres quantifiées $f_n = n\\frac{c}{2L}$ (nœuds N et ventres V).", en: "Fixed ends impose $L = n\\lambda_n/2$ and quantized eigenfrequencies $f_n = nc/(2L)$ (nodes N, antinodes V)." },
+      svg: svgWrap(`
+        <!-- Parois fixes -->
+        <line x1="95" y1="22" x2="95" y2="194" stroke="currentColor" stroke-width="3"/>
+        <line x1="435" y1="22" x2="435" y2="194" stroke="currentColor" stroke-width="3"/>
+        <!-- Mode n = 1 (y=50) -->
+        <line x1="95" y1="50" x2="435" y2="50" stroke="var(--text-secondary)" stroke-width="1" stroke-dasharray="3 3"/>
+        <path d="M 95 50 Q 265 18 435 50" fill="none" stroke="#38bdf8" stroke-width="2.8"/>
+        <path d="M 95 50 Q 265 82 435 50" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.7"/>
+        <circle cx="95" cy="50" r="4" fill="#f43f5e"/>
+        <circle cx="435" cy="50" r="4" fill="#f43f5e"/>
+        <text x="265" y="30" text-anchor="middle" fill="#22c55e" font-size="11" font-weight="800">V</text>
+        <text x="452" y="47" fill="#38bdf8" font-size="12" font-weight="800">n = 1 (f₁)</text>
+        <text x="452" y="61" fill="var(--text-secondary)" font-size="10.5">L = λ₁ / 2</text>
+        <!-- Mode n = 2 (y=108) -->
+        <line x1="95" y1="108" x2="435" y2="108" stroke="var(--text-secondary)" stroke-width="1" stroke-dasharray="3 3"/>
+        <path d="M 95 108 Q 180 78 265 108 Q 350 138 435 108" fill="none" stroke="#22c55e" stroke-width="2.8"/>
+        <path d="M 95 108 Q 180 138 265 108 Q 350 78 435 108" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.7"/>
+        <circle cx="95" cy="108" r="4" fill="#f43f5e"/>
+        <circle cx="265" cy="108" r="4.5" fill="#f43f5e"/>
+        <circle cx="435" cy="108" r="4" fill="#f43f5e"/>
+        <text x="265" y="96" text-anchor="middle" fill="#f43f5e" font-size="10.5" font-weight="800">N</text>
+        <text x="180" y="90" text-anchor="middle" fill="#22c55e" font-size="10.5" font-weight="800">V</text>
+        <text x="350" y="90" text-anchor="middle" fill="#22c55e" font-size="10.5" font-weight="800">V</text>
+        <text x="452" y="105" fill="#22c55e" font-size="12" font-weight="800">n = 2 (2 f₁)</text>
+        <text x="452" y="119" fill="var(--text-secondary)" font-size="10.5">L = λ₂</text>
+        <!-- Mode n = 3 (y=166) -->
+        <line x1="95" y1="166" x2="435" y2="166" stroke="var(--text-secondary)" stroke-width="1" stroke-dasharray="3 3"/>
+        <path d="M 95 166 Q 152 138 208 166 Q 265 194 322 166 Q 378 138 435 166" fill="none" stroke="#f59e0b" stroke-width="2.8"/>
+        <path d="M 95 166 Q 152 194 208 166 Q 265 138 322 166 Q 378 194 435 166" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.7"/>
+        <circle cx="95" cy="166" r="4" fill="#f43f5e"/>
+        <circle cx="208" cy="166" r="4.5" fill="#f43f5e"/>
+        <circle cx="322" cy="166" r="4.5" fill="#f43f5e"/>
+        <circle cx="435" cy="166" r="4" fill="#f43f5e"/>
+        <text x="452" y="163" fill="#f59e0b" font-size="12" font-weight="800">n = 3 (3 f₁)</text>
+        <text x="452" y="177" fill="var(--text-secondary)" font-size="10.5">L = 3 λ₃ / 2</text>
+        <!-- Legende -->
+        <text x="48" y="54" text-anchor="middle" fill="#f43f5e" font-size="11" font-weight="700">N : nœud</text>
+        <text x="48" y="72" text-anchor="middle" fill="#22c55e" font-size="11" font-weight="700">V : ventre</text>
+        <text x="265" y="216" text-anchor="middle" fill="currentColor" font-size="12.5" font-weight="800">Distance entre 2 nœuds consécutifs = λₙ / 2   ·   fₙ = n · c / (2L)</text>
+      `)
+    },
+
+    // 35. Force de Lorentz & mouvement cyclotron
+    "lorentz": {
+      title: { fr: "Force de Lorentz et trajectoire circulaire uniforme dans $\\vec{B}$", en: "Lorentz Force & Circular Cyclotron Motion in Uniform $\\vec{B}$" },
+      caption: { fr: "La force magnétique $\\vec{F}_m = q\\vec{v}\\wedge\\vec{B}$ ne travaille pas ($v = \\text{cte}$) et impose un rayon cyclotron $R = \\frac{mv}{|q|B}$.", en: "Magnetic force $\\vec{F}_m = q\\vec{v}\\times\\vec{B}$ does zero work ($v = \\text{const}$) with cyclotron radius $R = mv/(|q|B)$." },
+      svg: svgWrap(`
+        <!-- Zone champ B sortant -->
+        <rect x="34" y="24" width="286" height="186" rx="12" fill="rgba(56,189,248,0.10)" stroke="rgba(56,189,248,0.4)" stroke-dasharray="5 4"/>
+        <text x="52" y="46" fill="#38bdf8" font-size="13" font-weight="800">B ⊙ (sortant)</text>
+        <!-- Symboles B sortant -->
+        <circle cx="70" cy="184" r="6" fill="none" stroke="#38bdf8" stroke-width="1.4"/><circle cx="70" cy="184" r="1.8" fill="#38bdf8"/>
+        <circle cx="290" cy="48" r="6" fill="none" stroke="#38bdf8" stroke-width="1.4"/><circle cx="290" cy="48" r="1.8" fill="#38bdf8"/>
+        <circle cx="290" cy="184" r="6" fill="none" stroke="#38bdf8" stroke-width="1.4"/><circle cx="290" cy="184" r="1.8" fill="#38bdf8"/>
+        <!-- Trajectoire circulaire -->
+        <circle cx="178" cy="118" r="66" fill="none" stroke="#f59e0b" stroke-width="2.6" stroke-dasharray="7 4"/>
+        <circle cx="178" cy="118" r="3.5" fill="currentColor"/>
+        <!-- Rayon R -->
+        <line x1="178" y1="118" x2="122" y2="152" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 2"/>
+        <text x="142" y="131" fill="currentColor" font-size="12" font-weight="800">R</text>
+        <!-- Particule q > 0 au sommet -->
+        <circle cx="178" cy="52" r="9" fill="#f43f5e"/>
+        <text x="178" y="56" text-anchor="middle" fill="#fff" font-size="10.5" font-weight="800">q⁺</text>
+        <!-- Vecteur vitesse v (vers la droite) -->
+        <line x1="188" y1="52" x2="250" y2="52" stroke="#22c55e" stroke-width="2.8" marker-end="url(#arr-green)"/>
+        <text x="234" y="42" fill="#22c55e" font-size="12.5" font-weight="800">v</text>
+        <!-- Force de Lorentz F_m (centripete, vers le bas) -->
+        <line x1="178" y1="62" x2="178" y2="108" stroke="#f43f5e" stroke-width="2.8" marker-end="url(#arr-red)"/>
+        <text x="190" y="96" fill="#f43f5e" font-size="12" font-weight="800">F_m = q v ∧ B</text>
+        <!-- Encadre formules -->
+        <rect x="338" y="34" width="202" height="162" rx="10" fill="rgba(245,158,11,0.10)" stroke="rgba(245,158,11,0.45)" stroke-width="1.6"/>
+        <text x="439" y="60" text-anchor="middle" fill="#f59e0b" font-size="13" font-weight="800">Mouvement cyclotron</text>
+        <text x="439" y="88" text-anchor="middle" fill="currentColor" font-size="12">F_m ⊥ v  ⇒  P(F_m) = 0</text>
+        <text x="439" y="112" text-anchor="middle" fill="#22c55e" font-size="12" font-weight="700">v = cte (circulaire uniforme)</text>
+        <text x="439" y="142" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="800">R = m v / (|q| B)</text>
+        <text x="439" y="170" text-anchor="middle" fill="#f43f5e" font-size="12.5" font-weight="800">ω_c = |q| B / m</text>
+      `)
+    },
+
+    // 36. Référentiel tournant : forces d'inertie de Coriolis et d'entraînement
+    "coriolis": {
+      title: { fr: "Référentiel tournant : forces de Coriolis ($\\vec{F}_{ic}$) et centrifuge ($\\vec{F}_{ie}$)", en: "Rotating Frame: Coriolis ($\\vec{F}_{ic}$) & Centrifugal ($\\vec{F}_{ie}$) Forces" },
+      caption: { fr: "Dans un référentiel tournant à $\\vec{\\Omega}$, s'ajoutent $\\vec{F}_{ie} = m\\Omega^2 \\overrightarrow{HM}$ et $\\vec{F}_{ic} = -2m\\vec{\\Omega}\\wedge\\vec{v}_r$ (déviation vers la droite dans l'hémisphère Nord).", en: "In a rotating frame, fictitious forces are centrifugal $\\vec{F}_{ie} = m\\Omega^2\\overrightarrow{HM}$ and Coriolis $\\vec{F}_{ic} = -2m\\vec{\\Omega}\\times\\vec{v}_r$." },
+      svg: svgWrap(`
+        <!-- Disque en rotation -->
+        <circle cx="170" cy="118" r="88" fill="rgba(56,189,248,0.10)" stroke="#38bdf8" stroke-width="2.2"/>
+        <!-- Fleche rotation Omega anti-horaire -->
+        <path d="M 122 44 A 88 88 0 0 1 218 44" fill="none" stroke="#a855f7" stroke-width="2.4" marker-start="url(#arr-acc)"/>
+        <text x="170" y="24" text-anchor="middle" fill="#a855f7" font-size="12.5" font-weight="800">Rotation Ω ⊙ (anti-horaire)</text>
+        <!-- Centre O -->
+        <circle cx="170" cy="118" r="4" fill="currentColor"/>
+        <text x="158" y="132" fill="currentColor" font-size="11.5" font-weight="700">O</text>
+        <!-- Trajectoire deviee -->
+        <path d="M 170 118 Q 204 114, 240 156" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 3"/>
+        <!-- Point M sur l'axe radial droit -->
+        <line x1="170" y1="118" x2="214" y2="118" stroke="var(--text-secondary)" stroke-width="1.4" stroke-dasharray="3 2"/>
+        <circle cx="214" cy="118" r="6" fill="currentColor"/>
+        <text x="206" y="108" fill="currentColor" font-size="12" font-weight="800">M</text>
+        <!-- Vitesse relative vr vers la droite -->
+        <line x1="220" y1="118" x2="274" y2="118" stroke="#22c55e" stroke-width="2.8" marker-end="url(#arr-green)"/>
+        <text x="266" y="108" fill="#22c55e" font-size="12" font-weight="800">v_r</text>
+        <!-- Force centrifuge Fie (radiale sortante, decalee legerement en haut) -->
+        <line x1="220" y1="110" x2="262" y2="95" stroke="#38bdf8" stroke-width="2.4" marker-end="url(#arr-acc)"/>
+        <text x="266" y="92" fill="#38bdf8" font-size="11.5" font-weight="800">F_ie</text>
+        <!-- Force de Coriolis Fic (vers le bas = droite de vr) -->
+        <line x1="214" y1="124" x2="214" y2="180" stroke="#f43f5e" stroke-width="2.8" marker-end="url(#arr-red)"/>
+        <text x="224" y="176" fill="#f43f5e" font-size="12" font-weight="800">F_ic (Coriolis)</text>
+        <!-- Encadre formules -->
+        <rect x="315" y="42" width="225" height="148" rx="10" fill="rgba(244,63,94,0.09)" stroke="rgba(244,63,94,0.45)" stroke-width="1.6"/>
+        <text x="427" y="68" text-anchor="middle" fill="#f43f5e" font-size="13" font-weight="800">PFD en référentiel tournant</text>
+        <text x="427" y="94" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700">m a_r = F + F_ie + F_ic</text>
+        <text x="427" y="122" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="700">F_ie = + m Ω² r u_r (centrifuge)</text>
+        <text x="427" y="148" text-anchor="middle" fill="#f43f5e" font-size="12" font-weight="800">F_ic = −2 m (Ω ∧ v_r)</text>
+        <text x="427" y="172" text-anchor="middle" fill="#22c55e" font-size="11">P(F_ic) = F_ic · v_r = 0 (ne travaille pas)</text>
+      `)
+    },
+
+    // 37. Interféromètre de Michelson en lame d'air
+    "michelson": {
+      title: { fr: "Interféromètre de Michelson réglé en lame d'air (anneaux d'égale inclinaison)", en: "Michelson Interferometer in Air-Slab Mode (Equal-Inclination Rings)" },
+      caption: { fr: "La séparatrice divise l'amplitude vers $M_1$ et $M_2$ ($M_2'$ image de $M_2$) : différence de marche $\\delta = 2e\\cos i$.", en: "Beam splitter sends light to $M_1$ and $M_2$: path difference $\\delta = 2e\\cos i$ forms concentric circular rings." },
+      svg: svgWrap(`
+        <!-- Source S -->
+        <circle cx="54" cy="112" r="10" fill="#f59e0b"/>
+        <text x="54" y="138" text-anchor="middle" fill="#f59e0b" font-size="12" font-weight="800">Source S</text>
+        <!-- Separatrice a 45 deg -->
+        <line x1="168" y1="142" x2="228" y2="82" stroke="#38bdf8" stroke-width="4"/>
+        <text x="164" y="92" text-anchor="end" fill="#38bdf8" font-size="11.5" font-weight="800">Séparatrice (Sp)</text>
+        <!-- Miroir M1 (en haut) -->
+        <line x1="160" y1="30" x2="236" y2="30" stroke="currentColor" stroke-width="4"/>
+        <text x="246" y="34" fill="currentColor" font-size="12.5" font-weight="800">M₁</text>
+        <!-- Image M2' (en haut decalee de e) -->
+        <line x1="164" y1="46" x2="232" y2="46" stroke="#a855f7" stroke-width="2" stroke-dasharray="4 3"/>
+        <text x="246" y="51" fill="#a855f7" font-size="11" font-weight="700">M₂' (lame e)</text>
+        <!-- Miroir M2 (a droite) -->
+        <line x1="308" y1="74" x2="308" y2="150" stroke="currentColor" stroke-width="4"/>
+        <text x="320" y="116" fill="currentColor" font-size="12.5" font-weight="800">M₂</text>
+        <!-- Rayons optiques -->
+        <line x1="64" y1="112" x2="198" y2="112" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arr-warn)"/>
+        <line x1="198" y1="112" x2="198" y2="34" stroke="#f43f5e" stroke-width="2.2"/>
+        <line x1="198" y1="112" x2="304" y2="112" stroke="#22c55e" stroke-width="2.2"/>
+        <line x1="198" y1="112" x2="198" y2="192" stroke="#38bdf8" stroke-width="2.6" marker-end="url(#arr-acc)"/>
+        <!-- Ecran E -->
+        <line x1="158" y1="198" x2="238" y2="198" stroke="currentColor" stroke-width="3"/>
+        <text x="198" y="216" text-anchor="middle" fill="currentColor" font-size="11.5" font-weight="700">Écran (plan focal)</text>
+        <!-- Inset Anneaux d'egale inclinaison -->
+        <rect x="366" y="24" width="170" height="184" rx="10" fill="rgba(15,23,42,0.22)" stroke="rgba(56,189,248,0.45)" stroke-width="1.6"/>
+        <text x="451" y="44" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="800">Anneaux (lame d'air)</text>
+        <circle cx="451" cy="108" r="46" fill="none" stroke="#f59e0b" stroke-width="2.2" opacity="0.6"/>
+        <circle cx="451" cy="108" r="33" fill="none" stroke="#f59e0b" stroke-width="2.6" opacity="0.8"/>
+        <circle cx="451" cy="108" r="19" fill="none" stroke="#f59e0b" stroke-width="3"/>
+        <circle cx="451" cy="108" r="6" fill="#f59e0b"/>
+        <text x="451" y="176" text-anchor="middle" fill="currentColor" font-size="12" font-weight="800">δ = 2 e cos(i)</text>
+        <text x="451" y="196" text-anchor="middle" fill="#22c55e" font-size="11">I = 2 I₀ [1 + cos(2πδ/λ)]</text>
+      `)
+    },
+
+    // 38. Théorème de Gauss et Théorème d'Ampère
+    "gauss": {
+      title: { fr: "Théorème de Gauss (électrostatique) et théorème d'Ampère (magnétostatique)", en: "Gauss's Law (Electrostatics) & Ampère's Law (Magnetostatics)" },
+      caption: { fr: "Flux sortant $\\iint_\\Sigma \\vec{E}\\cdot d\\vec{S} = \\frac{Q_{\\text{int}}}{\\varepsilon_0}$ et circulation $\\oint_\\Gamma \\vec{B}\\cdot d\\vec{\\ell} = \\mu_0 I_{\\text{enl}}$ (exploiter symétries et invariances).", en: "Electric flux $\\iint_\\Sigma \\vec{E}\\cdot d\\vec{S} = Q_{\\text{int}}/\\varepsilon_0$ and magnetic circulation $\\oint_\\Gamma \\vec{B}\\cdot d\\vec{\\ell} = \\mu_0 I_{\\text{enc}}$." },
+      svg: svgWrap(`
+        <!-- Panneau gauche : Gauss -->
+        <text x="140" y="28" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="800">Théorème de Gauss</text>
+        <circle cx="140" cy="112" r="56" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 4"/>
+        <circle cx="140" cy="112" r="14" fill="rgba(244,63,94,0.28)" stroke="#f43f5e" stroke-width="2"/>
+        <text x="140" y="117" text-anchor="middle" fill="#f43f5e" font-size="12" font-weight="800">+Q</text>
+        <!-- Fleches E radiales -->
+        <line x1="196" y1="112" x2="234" y2="112" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arr-warn)"/>
+        <line x1="84" y1="112" x2="46" y2="112" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arr-warn)"/>
+        <line x1="140" y1="56" x2="140" y2="34" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arr-warn)"/>
+        <line x1="180" y1="72" x2="208" y2="46" stroke="#f59e0b" stroke-width="2.4" marker-end="url(#arr-warn)"/>
+        <text x="218" y="64" fill="#f59e0b" font-size="11.5" font-weight="800">E // dS</text>
+        <text x="184" y="156" fill="#38bdf8" font-size="11.5" font-weight="700">Surface Σ</text>
+        <text x="140" y="206" text-anchor="middle" fill="currentColor" font-size="12.5" font-weight="800">∬_Σ E · dS = Q_int / ε₀</text>
+        <!-- Separateur -->
+        <line x1="280" y1="22" x2="280" y2="214" stroke="var(--text-secondary)" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+        <!-- Panneau droit : Ampere -->
+        <text x="420" y="28" text-anchor="middle" fill="#22c55e" font-size="13" font-weight="800">Théorème d'Ampère</text>
+        <circle cx="420" cy="112" r="56" fill="rgba(34,197,94,0.10)" stroke="#22c55e" stroke-width="2.2" stroke-dasharray="6 4"/>
+        <!-- Fil courant I sortant -->
+        <circle cx="420" cy="112" r="14" fill="rgba(245,158,11,0.24)" stroke="#f59e0b" stroke-width="2"/>
+        <circle cx="420" cy="112" r="3.5" fill="#f59e0b"/>
+        <text x="444" y="116" fill="#f59e0b" font-size="12" font-weight="800">I ⊙</text>
+        <!-- Vecteurs B tangents (anti-horaire) -->
+        <line x1="420" y1="56" x2="378" y2="56" stroke="#22c55e" stroke-width="2.6" marker-end="url(#arr-green)"/>
+        <line x1="476" y1="112" x2="476" y2="72" stroke="#22c55e" stroke-width="2.6" marker-end="url(#arr-green)"/>
+        <line x1="420" y1="168" x2="462" y2="168" stroke="#22c55e" stroke-width="2.6" marker-end="url(#arr-green)"/>
+        <text x="498" y="88" fill="#22c55e" font-size="12" font-weight="800">B // dl</text>
+        <text x="352" y="156" fill="#22c55e" font-size="11.5" font-weight="700">Contour Γ</text>
+        <text x="420" y="206" text-anchor="middle" fill="currentColor" font-size="12.5" font-weight="800">∮_Γ B · dl = μ₀ I_enl</text>
+      `)
+    },
+
+    // 39. Barrière de potentiel quantique & effet tunnel
+    "tunnel": {
+      title: { fr: "Effet tunnel quantique à travers une barrière de potentiel ($E < V_0$)", en: "Quantum Tunneling Through a Potential Barrier ($E < V_0$)" },
+      caption: { fr: "Dans la zone classiquement interdite ($0 < x < L$), l'onde est évanescente ($e^{-\\kappa x}$) et la transmission décroît exponentiellement : $T \\propto e^{-2\\kappa L}$.", en: "Inside the classically forbidden barrier ($E < V_0$), $\\psi$ decays as $e^{-\\kappa x}$ yielding transmission $T \\propto e^{-2\\kappa L}$." },
+      svg: svgWrap(`
+        <!-- Axes -->
+        <line x1="42" y1="184" x2="528" y2="184" stroke="currentColor" stroke-width="1.8" marker-end="url(#arr-txt)"/>
+        <line x1="42" y1="194" x2="42" y2="24" stroke="currentColor" stroke-width="1.8" marker-end="url(#arr-txt)"/>
+        <text x="534" y="188" fill="currentColor" font-size="12" font-weight="700">x</text>
+        <text x="52" y="34" fill="currentColor" font-size="11.5" font-weight="700">E, V(x)</text>
+        <!-- Barriere de potentiel V0 -->
+        <rect x="215" y="44" width="120" height="140" fill="rgba(244,63,94,0.16)" stroke="#f43f5e" stroke-width="2.4"/>
+        <text x="275" y="64" text-anchor="middle" fill="#f43f5e" font-size="12.5" font-weight="800">Barrière V₀</text>
+        <text x="215" y="198" text-anchor="middle" fill="currentColor" font-size="11">0</text>
+        <text x="335" y="198" text-anchor="middle" fill="currentColor" font-size="11">L</text>
+        <!-- Niveau d'energie E < V0 -->
+        <line x1="42" y1="120" x2="518" y2="120" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="6 4"/>
+        <text x="64" y="112" fill="#f59e0b" font-size="12" font-weight="800">E &lt; V₀</text>
+        <!-- Onde incidente (zone I) -->
+        <path d="M 52 120 Q 72 82, 92 120 T 132 120 T 172 120 T 215 92" fill="none" stroke="#38bdf8" stroke-width="2.8"/>
+        <text x="128" y="74" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="700">Onde incidente</text>
+        <!-- Onde evanescente dans la barriere (zone II) -->
+        <path d="M 215 92 C 245 108, 285 116, 335 116" fill="none" stroke="#f59e0b" stroke-width="3"/>
+        <text x="275" y="96" text-anchor="middle" fill="#f59e0b" font-size="11" font-weight="800">∝ exp(−κ x)</text>
+        <!-- Onde transmise (zone III) -->
+        <path d="M 335 116 Q 355 104, 375 120 T 415 120 T 455 120 T 495 120" fill="none" stroke="#22c55e" stroke-width="2.8"/>
+        <text x="430" y="94" text-anchor="middle" fill="#22c55e" font-size="11.5" font-weight="800">Onde transmise (T &gt; 0)</text>
+        <!-- Formule en bas -->
+        <text x="280" y="218" text-anchor="middle" fill="currentColor" font-size="12" font-weight="800">κ = √[2m(V₀ − E)] / ℏ   ·   T ∝ exp(−2 κ L)</text>
+      `)
+    },
+
+    // 40. Diagramme potentiel-pH (E-pH) du Fer
+    "diagramme-eph": {
+      title: { fr: "Diagramme potentiel-pH ($E$-pH) du fer : immunité, corrosion, passivation", en: "Pourbaix ($E$-pH) Diagram of Iron: Immunity, Corrosion & Passivation" },
+      caption: { fr: "Permet de prévoir la stabilité thermodynamique du métal : **immunité** ($\\text{Fe}$), **corrosion** ($\\text{Fe}^{2+}, \\text{Fe}^{3+}$) ou **passivation** ($\\text{Fe(OH)}_3$).", en: "Predicts thermodynamic domains of iron: **immunity** ($\\text{Fe}$), **corrosion** ($\\text{Fe}^{2+}/\\text{Fe}^{3+}$), or **passivation** ($\\text{Fe(OH)}_3$)." },
+      svg: svgWrap(`
+        <!-- Axes E vs pH -->
+        <line x1="78" y1="194" x2="518" y2="194" stroke="currentColor" stroke-width="2" marker-end="url(#arr-txt)"/>
+        <line x1="78" y1="194" x2="78" y2="24" stroke="currentColor" stroke-width="2" marker-end="url(#arr-txt)"/>
+        <text x="526" y="198" fill="currentColor" font-size="12" font-weight="700">pH</text>
+        <text x="66" y="32" text-anchor="end" fill="currentColor" font-size="12" font-weight="700">E (V)</text>
+        <!-- Zones colorees -->
+        <!-- Immunite (Fe solide, bas) -->
+        <polygon points="78,150 320,150 495,184 495,194 78,194" fill="rgba(34,197,94,0.20)"/>
+        <!-- Corrosion (Fe2+ / Fe3+, haut gauche) -->
+        <polygon points="78,36 165,36 165,92 320,150 78,150" fill="rgba(244,63,94,0.18)"/>
+        <!-- Passivation (Fe(OH)3 / Fe(OH)2, droite) -->
+        <polygon points="165,36 495,36 495,184 320,150 165,92" fill="rgba(56,189,248,0.18)"/>
+        <!-- Frontieres du Fer -->
+        <line x1="78" y1="150" x2="320" y2="150" stroke="#22c55e" stroke-width="2.4"/>
+        <line x1="320" y1="150" x2="495" y2="184" stroke="#22c55e" stroke-width="2.4"/>
+        <line x1="78" y1="92" x2="165" y2="92" stroke="#f43f5e" stroke-width="2"/>
+        <line x1="165" y1="36" x2="165" y2="92" stroke="#38bdf8" stroke-width="2.4"/>
+        <line x1="165" y1="92" x2="320" y2="150" stroke="#38bdf8" stroke-width="2.4"/>
+        <line x1="320" y1="150" x2="320" y2="182" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="4 3"/>
+        <!-- Droites de l'eau (O2/H2O et H+/H2) -->
+        <line x1="78" y1="54" x2="495" y2="132" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="6 4"/>
+        <line x1="78" y1="126" x2="495" y2="192" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="6 4"/>
+        <text x="458" y="114" fill="#f59e0b" font-size="10.5" font-weight="700">O₂/H₂O</text>
+        <text x="458" y="176" fill="#f59e0b" font-size="10.5" font-weight="700">H⁺/H₂</text>
+        <!-- Labels domaines -->
+        <text x="122" y="70" text-anchor="middle" fill="#f43f5e" font-size="12" font-weight="800">Fe³⁺</text>
+        <text x="155" y="130" text-anchor="middle" fill="#f43f5e" font-size="12" font-weight="800">CORROSION (Fe²⁺)</text>
+        <text x="342" y="88" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="800">PASSIVATION</text>
+        <text x="342" y="106" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="700">Fe(OH)₃ (s) / Fe(OH)₂ (s)</text>
+        <text x="225" y="178" text-anchor="middle" fill="#22c55e" font-size="13" font-weight="800">IMMUNITÉ — Fe (s)</text>
+        <!-- Graduations -->
+        <text x="70" y="96" text-anchor="end" fill="var(--text-secondary)" font-size="10.5">+0,77</text>
+        <text x="70" y="154" text-anchor="end" fill="var(--text-secondary)" font-size="10.5">−0,44</text>
+        <text x="165" y="210" text-anchor="middle" fill="var(--text-secondary)" font-size="10.5">pH ≈ 2</text>
+        <text x="320" y="210" text-anchor="middle" fill="var(--text-secondary)" font-size="10.5">pH ≈ 7</text>
+        <text x="488" y="210" text-anchor="middle" fill="var(--text-secondary)" font-size="10.5">14</text>
+      `)
     }
   };
 

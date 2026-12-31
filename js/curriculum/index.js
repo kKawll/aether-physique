@@ -5,6 +5,23 @@ window.CurriculumAPI = (function() {
     ...(window.CurriculumPC_Prepa || [])
   ];
 
+  // Merge extended Physique-Chimie chapters cleanly into their matching year & theme
+  const allExtEntries = [
+    ...(window.CurriculumPCExt_Lycee || []),
+    ...(window.CurriculumPCExt_PrepaSup || []),
+    ...(window.CurriculumPCExt_PrepaSpe || [])
+  ];
+  for (const entry of allExtEntries) {
+    const targetYear = years.find((y) => y.id === entry.yearId);
+    if (!targetYear) continue;
+    const targetTheme =
+      targetYear.themes.find((t) => t.id === entry.themeId) || targetYear.themes[0];
+    if (!targetTheme) continue;
+    if (!targetTheme.chapters.some((c) => c.id === entry.chapter.id)) {
+      targetTheme.chapters.push(entry.chapter);
+    }
+  }
+
   const chaptersById = {};
   const orderedChapters = [];
 
