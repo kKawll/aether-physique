@@ -1,4 +1,4 @@
-# AetherPhysique — v1.2 (Programme complet 64 chapitres · PWA)
+# AetherPhysique — v1.3 (Programme complet 80 chapitres · PWA)
 
 Application web installable (**PWA**) d'apprentissage de la **Physique-Chimie** conforme au programme français, de la **Seconde jusqu'aux Classes Préparatoires (MPSI, PCSI, MP, PC, PSI)**, avec **schémas scientifiques SVG annotés**, rendu **LaTeX (KaTeX)** et **mode hors-ligne**.
 
@@ -10,11 +10,11 @@ Application web installable (**PWA**) d'apprentissage de la **Physique-Chimie** 
 - **iPhone / iPad (Safari)** : ouvre le lien puis **Partager → Sur l'écran d'accueil**.
 - **Mode hors-ligne** : une fois ouverte une première fois, l'appli fonctionne même sans connexion internet grâce au Service Worker (`sw.js`).
 
-## Fonctionnalités principales (v1.2)
-- **Programme complet (64 chapitres alignés sur Hatier 2nde/1ère/Term, Dunod Tout-en-Un MPSI/PCSI/MP/PC/PSI et H-Prépa Chimie)** :
-  - **Lycée (24 chapitres)** : Seconde (7), Première Spé (8), Terminale Spé (9).
-  - **Prépa (40 chapitres)** : Sup (**MPSI** 8, **PCSI** 8) et Spé (**MP** 8, **PC** 8, **PSI** 8).
-- **40 schémas scientifiques vectoriels SVG** intégrés aux cours (dilution, atome, VSEPR, radioactivité, photoélectrique, Snell-Descartes, circuits Ohm/RC/RLC, titrage, lentille mince, prédominance pH, cinétique $t_{1/2}$, tir parabolique, diffraction, Michelson, Gauss, Lorentz, Coriolis, corde stationnaire, cycle de Carnot, lunette afocale, Archimède, ondes EM, puits quantique, effet tunnel, loi de Fourier, Venturi/Bernoulli, pile Daniell, diagramme E-pH, rails de Laplace, diagramme de Bode, effet de peau…).
+## Fonctionnalités principales (v1.3)
+- **Programme complet (80 chapitres alignés sur Hatier 2nde/1ère/Term, Dunod Tout-en-Un MPSI/PCSI/MP/PC/PSI et H-Prépa Chimie)** :
+  - **Lycée (30 chapitres — 80 XP/chapitre)** : Seconde (9), Première Spé (10), Terminale Spé (11).
+  - **Prépa (50 chapitres — 240 XP/chapitre par filière)** : Sup (**MPSI** 10, **PCSI** 10) et Spé (**MP** 10, **PC** 10, **PSI** 10).
+- **45 schémas scientifiques vectoriels SVG** intégrés aux cours (dilution, atome, VSEPR, Beer-Lambert, radioactivité, photoélectrique, Snell-Descartes, circuits Ohm/RC/RLC, titrage pH-métrique, lentille mince, prédominance pH, cinétique $t_{1/2}$, tir parabolique, diffraction, Michelson, Gauss, Lorentz, Coriolis, solide en rotation, corde stationnaire, Clapeyron $(P,v)$, cycle de Carnot, cristallographie CFC, lunette afocale, Archimède, ondes EM, puits quantique, effet tunnel, loi de Fourier, Venturi/Bernoulli, pile Daniell, diagramme E-pH, rails de Laplace, diagramme de Bode, effet de peau…).
 - **Parcours pédagogique par chapitre** : cours détaillé + schéma + exemple résolu pas à pas → série de **10 exercices** (validation ≥ 80 %) → **test de conclusion**.
 - **📐 Démonstrations de lois exigibles** (Terminale Spé & Prépa) dans le Cours et dans l'Espace Révision.
 - **Espace Révision complet** : **Flashcards**, **QCM Flash**, **Cartes Mentales**, **Fiches de révision**, **Rédaction DS/Concours** et **Démonstrations**.

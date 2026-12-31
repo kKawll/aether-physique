@@ -1232,6 +1232,222 @@ window.DiagramAPI = (function() {
         <text x="320" y="210" text-anchor="middle" fill="var(--text-secondary)" font-size="10.5">pH ≈ 7</text>
         <text x="488" y="210" text-anchor="middle" fill="var(--text-secondary)" font-size="10.5">14</text>
       `)
+    },
+
+    // 41. Loi de Beer-Lambert (spectrophotométrie UV-visible)
+    "beer-lambert": {
+      title: { fr: "Spectrophotométrie UV-visible et loi de Beer-Lambert ($A = \\varepsilon \\ell C$)", en: "UV-Visible Spectrophotometry & Beer-Lambert Law ($A = \\varepsilon \\ell C$)" },
+      caption: { fr: "En solution diluée, l'absorbance $A = \\log(I_0 / I)$ est proportionnelle à la concentration $C$ : la droite d'étalonnage $A = k C$ passe par l'origine.", en: "For dilute solutions, absorbance $A = \\log(I_0/I) = \\varepsilon \\ell C$ is linear in concentration $C$." },
+      svg: svgWrap(`
+        <!-- Panneau gauche : spectrophotometre -->
+        <rect x="24" y="84" width="52" height="52" rx="8" fill="rgba(245,158,11,0.20)" stroke="#f59e0b" stroke-width="2"/>
+        <text x="50" y="108" text-anchor="middle" fill="#f59e0b" font-size="11" font-weight="800">Lampe</text>
+        <text x="50" y="124" text-anchor="middle" fill="#f59e0b" font-size="10.5">λ_max</text>
+        <!-- Faisceau incident I0 -->
+        <line x1="76" y1="110" x2="124" y2="110" stroke="#f59e0b" stroke-width="3.2" marker-end="url(#arr-warn)"/>
+        <text x="100" y="96" text-anchor="middle" fill="#f59e0b" font-size="12" font-weight="800">I₀</text>
+        <!-- Cuve largeur l -->
+        <rect x="130" y="62" width="56" height="96" rx="4" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="2.4"/>
+        <text x="158" y="114" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="800">Cuve</text>
+        <text x="158" y="130" text-anchor="middle" fill="var(--text-secondary)" font-size="10.5">conc. C</text>
+        <line x1="130" y1="172" x2="186" y2="172" stroke="currentColor" stroke-width="1.6" marker-start="url(#arr-txt)" marker-end="url(#arr-txt)"/>
+        <text x="158" y="190" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700">ℓ (cm)</text>
+        <!-- Faisceau transmis I -->
+        <line x1="186" y1="110" x2="230" y2="110" stroke="#22c55e" stroke-width="2" marker-end="url(#arr-green)"/>
+        <text x="208" y="96" text-anchor="middle" fill="#22c55e" font-size="12" font-weight="800">I &lt; I₀</text>
+        <!-- Detecteur -->
+        <rect x="234" y="88" width="44" height="44" rx="6" fill="rgba(34,197,94,0.18)" stroke="#22c55e" stroke-width="2"/>
+        <text x="256" y="114" text-anchor="middle" fill="#22c55e" font-size="11" font-weight="800">Dét.</text>
+        <text x="150" y="216" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="800">A = −log(I / I₀) = ε · ℓ · C</text>
+        <!-- Separateur -->
+        <line x1="298" y1="26" x2="298" y2="210" stroke="var(--text-secondary)" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+        <!-- Panneau droit : droite d'etalonnage A(C) -->
+        <line x1="332" y1="186" x2="532" y2="186" stroke="currentColor" stroke-width="1.8" marker-end="url(#arr-txt)"/>
+        <line x1="332" y1="186" x2="332" y2="30" stroke="currentColor" stroke-width="1.8" marker-end="url(#arr-txt)"/>
+        <text x="536" y="190" fill="currentColor" font-size="12" font-weight="700">C</text>
+        <text x="322" y="36" text-anchor="end" fill="currentColor" font-size="12" font-weight="700">A</text>
+        <!-- Droite A = k C -->
+        <line x1="332" y1="186" x2="512" y2="48" stroke="#38bdf8" stroke-width="3"/>
+        <!-- Points etalons -->
+        <circle cx="377" cy="151.5" r="4" fill="#f59e0b"/>
+        <circle cx="422" cy="117" r="4" fill="#f59e0b"/>
+        <circle cx="467" cy="82.5" r="4" fill="#f59e0b"/>
+        <!-- Lecture inconnue -->
+        <line x1="332" y1="100" x2="444" y2="100" stroke="#f43f5e" stroke-width="1.6" stroke-dasharray="4 3"/>
+        <line x1="444" y1="100" x2="444" y2="186" stroke="#f43f5e" stroke-width="1.6" stroke-dasharray="4 3"/>
+        <circle cx="444" cy="100" r="4.8" fill="#f43f5e"/>
+        <text x="326" y="104" text-anchor="end" fill="#f43f5e" font-size="11" font-weight="800">A_x</text>
+        <text x="444" y="204" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="800">C_x</text>
+        <text x="454" y="54" fill="#38bdf8" font-size="11.5" font-weight="800">Pente k = ε ℓ</text>
+      `)
+    },
+
+    // 42. Courbe de titrage pH-métrique & méthode des tangentes
+    "titrage-ph": {
+      title: { fr: "Titrage pH-métrique d'un acide par une base forte : saut de pH et point $E$", en: "pH-Metric Acid-Base Titration Curve & Equivalence Point $E$" },
+      caption: { fr: "À l'équivalence ($V = V_E$), le pH présente un point d'inflexion (pic de la dérivée $\\frac{d\\text{pH}}{dV}$) et les réactifs sont introduits en proportions stœchiométriques : $C_A V_A = C_B V_E$.", en: "At equivalence ($V = V_E$), $\\text{pH}(V)$ has an inflection point (maximum of $d\\text{pH}/dV$) with $C_A V_A = C_B V_E$." },
+      svg: svgWrap(`
+        <!-- Axes -->
+        <line x1="72" y1="192" x2="520" y2="192" stroke="currentColor" stroke-width="2" marker-end="url(#arr-txt)"/>
+        <line x1="72" y1="192" x2="72" y2="26" stroke="currentColor" stroke-width="2" marker-end="url(#arr-txt)"/>
+        <text x="526" y="196" fill="currentColor" font-size="12" font-weight="700">V_B</text>
+        <text x="60" y="34" text-anchor="end" fill="currentColor" font-size="12" font-weight="700">pH</text>
+        <!-- Graduations pH -->
+        <text x="64" y="114" text-anchor="end" fill="var(--text-secondary)" font-size="11">7</text>
+        <line x1="68" y1="110" x2="76" y2="110" stroke="currentColor" stroke-width="1.4"/>
+        <text x="64" y="46" text-anchor="end" fill="var(--text-secondary)" font-size="11">13</text>
+        <text x="64" y="172" text-anchor="end" fill="var(--text-secondary)" font-size="11">2</text>
+        <!-- Courbe derivee dpH/dV (pic rouge en arriere-plan) -->
+        <path d="M 80 190 L 230 189 C 258 188, 272 170, 280 54 C 288 170, 302 188, 330 189 L 495 190" fill="rgba(244,63,94,0.12)" stroke="#f43f5e" stroke-width="1.8" stroke-dasharray="5 3"/>
+        <text x="348" y="84" fill="#f43f5e" font-size="11.5" font-weight="700">Pic de dpH / dV</text>
+        <!-- Courbe sigmoide pH(V) -->
+        <path d="M 76 168 C 130 158, 210 150, 255 142 C 272 138, 276 118, 280 96 C 284 74, 290 58, 310 52 C 355 44, 430 42, 500 40" fill="none" stroke="#38bdf8" stroke-width="3.2"/>
+        <!-- Demi-equivalence (pH = pKa) -->
+        <line x1="72" y1="152" x2="176" y2="152" stroke="#a855f7" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <line x1="176" y1="152" x2="176" y2="192" stroke="#a855f7" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <circle cx="176" cy="152" r="4.5" fill="#a855f7"/>
+        <text x="176" y="210" text-anchor="middle" fill="#a855f7" font-size="11.5" font-weight="800">V_E / 2</text>
+        <text x="128" y="144" fill="#a855f7" font-size="11.5" font-weight="800">pH = pK_a</text>
+        <!-- Tangentes paralleles -->
+        <line x1="210" y1="156" x2="318" y2="128" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <line x1="242" y1="68" x2="350" y2="40" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <!-- Point equivalence E -->
+        <line x1="280" y1="96" x2="280" y2="192" stroke="#22c55e" stroke-width="2" stroke-dasharray="4 3"/>
+        <line x1="72" y1="96" x2="280" y2="96" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <circle cx="280" cy="96" r="5.5" fill="#22c55e"/>
+        <text x="294" y="102" fill="#22c55e" font-size="12.5" font-weight="800">E (V_E, pH_E)</text>
+        <text x="280" y="210" text-anchor="middle" fill="#22c55e" font-size="12.5" font-weight="800">V_E</text>
+        <!-- Encadre relation -->
+        <rect x="355" y="114" width="166" height="58" rx="8" fill="rgba(34,197,94,0.12)" stroke="#22c55e" stroke-width="1.5"/>
+        <text x="438" y="138" text-anchor="middle" fill="#22c55e" font-size="12.5" font-weight="800">C_A V_A = C_B V_E</text>
+        <text x="438" y="158" text-anchor="middle" fill="var(--text-secondary)" font-size="11">Saut brusque de pH</text>
+      `)
+    },
+
+    // 43. Diagramme de Clapeyron (P, v) d'un corps pur
+    "clapeyron": {
+      title: { fr: "Diagramme de Clapeyron $(P, v)$ d'un corps pur et théorème des moments", en: "Clapeyron $(P, v)$ Diagram of a Pure Substance & Lever Rule" },
+      caption: { fr: "Sous la courbe de saturation (cloche $L+V$), une isotherme est un palier horizontal $P = P_{\\text{sat}}(T)$ et le titre en vapeur vaut $x_V = \\frac{v - v_L}{v_V - v_L}$.", en: "Inside the two-phase dome ($L+V$), isotherms are horizontal at $P_{\\text{sat}}(T)$ with vapor quality $x_V = (v - v_L)/(v_V - v_L)$." },
+      svg: svgWrap(`
+        <!-- Axes P vs v -->
+        <line x1="68" y1="194" x2="520" y2="194" stroke="currentColor" stroke-width="2" marker-end="url(#arr-txt)"/>
+        <line x1="68" y1="194" x2="68" y2="24" stroke="currentColor" stroke-width="2" marker-end="url(#arr-txt)"/>
+        <text x="526" y="198" fill="currentColor" font-size="12" font-weight="700">v</text>
+        <text x="56" y="34" text-anchor="end" fill="currentColor" font-size="12" font-weight="700">P</text>
+        <!-- Cloche de saturation L+V -->
+        <path d="M 118 190 C 122 104, 152 60, 210 60 C 288 60, 385 118, 455 190 Z" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="2.8"/>
+        <!-- Point critique C -->
+        <circle cx="210" cy="60" r="5.5" fill="#f43f5e"/>
+        <text x="210" y="44" text-anchor="middle" fill="#f43f5e" font-size="12.5" font-weight="800">Point critique C</text>
+        <!-- Isotherme supercritique (T > Tc) -->
+        <path d="M 102 36 C 145 48, 250 68, 495 104" fill="none" stroke="#a855f7" stroke-width="1.8" stroke-dasharray="5 3"/>
+        <text x="452" y="92" fill="#a855f7" font-size="11" font-weight="700">T &gt; T_c</text>
+        <!-- Isotherme d'Andrews (T < Tc) avec palier horizontal -->
+        <path d="M 108 58 L 130 132 L 368 132 C 415 150, 455 162, 502 170" fill="none" stroke="#f59e0b" stroke-width="3"/>
+        <!-- Points L, M, V sur le palier -->
+        <circle cx="130" cy="132" r="4.8" fill="#22c55e"/>
+        <circle cx="268" cy="132" r="5" fill="#f43f5e"/>
+        <circle cx="368" cy="132" r="4.8" fill="#22c55e"/>
+        <text x="122" y="122" text-anchor="end" fill="#22c55e" font-size="12" font-weight="800">L</text>
+        <text x="268" y="120" text-anchor="middle" fill="#f43f5e" font-size="12" font-weight="800">M</text>
+        <text x="380" y="124" fill="#22c55e" font-size="12" font-weight="800">V</text>
+        <!-- Projections vL, v, vV -->
+        <line x1="130" y1="132" x2="130" y2="194" stroke="#22c55e" stroke-width="1.4" stroke-dasharray="3 3"/>
+        <line x1="268" y1="132" x2="268" y2="194" stroke="#f43f5e" stroke-width="1.4" stroke-dasharray="3 3"/>
+        <line x1="368" y1="132" x2="368" y2="194" stroke="#22c55e" stroke-width="1.4" stroke-dasharray="3 3"/>
+        <text x="130" y="210" text-anchor="middle" fill="#22c55e" font-size="11.5" font-weight="700">v_L</text>
+        <text x="268" y="210" text-anchor="middle" fill="#f43f5e" font-size="11.5" font-weight="800">v</text>
+        <text x="368" y="210" text-anchor="middle" fill="#22c55e" font-size="11.5" font-weight="700">v_V</text>
+        <!-- Zones -->
+        <text x="90" y="160" text-anchor="middle" fill="var(--text-secondary)" font-size="11" font-weight="700">Liquide</text>
+        <text x="245" y="176" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="800">Équilibre L + V</text>
+        <text x="460" y="142" text-anchor="middle" fill="var(--text-secondary)" font-size="11" font-weight="700">Vapeur sèche</text>
+        <!-- Encadre theoreme des moments -->
+        <rect x="334" y="24" width="204" height="50" rx="8" fill="rgba(245,158,11,0.12)" stroke="#f59e0b" stroke-width="1.5"/>
+        <text x="436" y="44" text-anchor="middle" fill="#f59e0b" font-size="11.5" font-weight="800">Théorème des moments</text>
+        <text x="436" y="63" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700">x_V = LM / LV = (v − v_L) / (v_V − v_L)</text>
+      `)
+    },
+
+    // 44. Solide en rotation autour d'un axe fixe (moment d'inertie J_Delta)
+    "solide-rotation": {
+      title: { fr: "Dynamique d'un solide en rotation autour d'un axe fixe $\\Delta$ ($J_\\Delta \\ddot{\\theta} = \\sum \\mathcal{M}_\\Delta$)", en: "Rigid Body Rotation About a Fixed Axis $\\Delta$ ($J_\\Delta \\ddot{\\theta} = \\sum \\mathcal{M}_\\Delta$)" },
+      caption: { fr: "Le théorème du moment cinétique scalaire donne $J_\\Delta \\ddot{\\theta} = \\sum \\mathcal{M}_\\Delta(\\vec{F}_{\\text{ext}})$, avec énergie cinétique $E_c = \\frac{1}{2} J_\\Delta \\dot{\\theta}^2$.", en: "Angular momentum theorem about fixed axis $\\Delta$: $J_\\Delta \\ddot{\\theta} = \\sum \\mathcal{M}_\\Delta$ and $E_c = \\frac{1}{2}J_\\Delta \\dot{\\theta}^2$." },
+      svg: svgWrap(`
+        <!-- Disque / Solide en rotation -->
+        <circle cx="176" cy="116" r="78" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="2.8"/>
+        <circle cx="176" cy="116" r="7" fill="currentColor"/>
+        <text x="164" y="136" text-anchor="end" fill="currentColor" font-size="12" font-weight="800">Axe Δ ⊙</text>
+        <!-- Rayon r et angle theta -->
+        <line x1="176" y1="116" x2="254" y2="116" stroke="var(--text-secondary)" stroke-width="1.4" stroke-dasharray="4 3"/>
+        <line x1="176" y1="116" x2="232" y2="62" stroke="#f59e0b" stroke-width="2.2"/>
+        <path d="M 214 116 A 38 38 0 0 0 204 88" fill="none" stroke="#f59e0b" stroke-width="2"/>
+        <text x="224" y="102" fill="#f59e0b" font-size="12.5" font-weight="800">θ</text>
+        <text x="196" y="84" fill="#f59e0b" font-size="11.5" font-weight="700">R</text>
+        <!-- Point P et force tangentielle F -->
+        <circle cx="232" cy="62" r="5" fill="#f43f5e"/>
+        <line x1="232" y1="62" x2="188" y2="18" stroke="#f43f5e" stroke-width="2.8" marker-end="url(#arr-red)"/>
+        <text x="178" y="30" text-anchor="end" fill="#f43f5e" font-size="12.5" font-weight="800">F (bras de levier d)</text>
+        <!-- Fleche rotation omega -->
+        <path d="M 114 70 A 78 78 0 0 0 114 162" fill="none" stroke="#22c55e" stroke-width="2.6" marker-end="url(#arr-green)"/>
+        <text x="72" y="120" text-anchor="middle" fill="#22c55e" font-size="12.5" font-weight="800">ω = θ̇</text>
+        <!-- Encadre lois -->
+        <rect x="304" y="30" width="236" height="170" rx="10" fill="rgba(56,189,248,0.10)" stroke="rgba(56,189,248,0.45)" stroke-width="1.6"/>
+        <text x="422" y="54" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="800">Lois de rotation (axe Δ)</text>
+        <text x="422" y="80" text-anchor="middle" fill="currentColor" font-size="12.5" font-weight="800">J_Δ · θ̈ = Σ M_Δ(F_ext)</text>
+        <text x="422" y="106" text-anchor="middle" fill="#22c55e" font-size="12" font-weight="700">L_Δ = J_Δ ω   ·   E_c = ½ J_Δ ω²</text>
+        <text x="422" y="132" text-anchor="middle" fill="#f59e0b" font-size="11.5" font-weight="700">P = M_Δ · ω</text>
+        <line x1="322" y1="146" x2="522" y2="146" stroke="var(--text-secondary)" stroke-width="1" opacity="0.4"/>
+        <text x="422" y="166" text-anchor="middle" fill="var(--text-secondary)" font-size="11">Disque plein : J_Δ = ½ m R²</text>
+        <text x="422" y="185" text-anchor="middle" fill="var(--text-secondary)" font-size="11">Cerceau : J_Δ = m R² · Tige (O) : ⅓ m L²</text>
+      `)
+    },
+
+    // 45. Cristallographie : maille Cubique Faces Centrées (CFC)
+    "cristallographie": {
+      title: { fr: "Cristallographie : maille Cubique Faces Centrées (CFC) et compacité", en: "Crystallography: Face-Centered Cubic (FCC) Unit Cell & Packing" },
+      caption: { fr: "Multiplicité $Z = 8\\times\\frac{1}{8} + 6\\times\\frac{1}{2} = 4$ atomes/maille, contact selon la diagonale d'une face $a\\sqrt{2} = 4R$ et compacité maximale $C = \\frac{\\pi\\sqrt{2}}{6} \\approx 0{,}74$.", en: "Multiplicity $Z = 4$ atoms/cell, face-diagonal contact $a\\sqrt{2} = 4R$, and close-packed density $C = \\pi\\sqrt{2}/6 \\approx 0.74$." },
+      svg: svgWrap(`
+        <!-- Cube en perspective cavaliere -->
+        <!-- Face arriere -->
+        <rect x="132" y="42" width="124" height="124" fill="none" stroke="var(--text-secondary)" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <!-- Aretes fuyantes -->
+        <line x1="88" y1="84" x2="132" y2="42" stroke="currentColor" stroke-width="1.6"/>
+        <line x1="212" y1="84" x2="256" y2="42" stroke="currentColor" stroke-width="1.6"/>
+        <line x1="212" y1="208" x2="256" y2="166" stroke="currentColor" stroke-width="1.6"/>
+        <line x1="88" y1="208" x2="132" y2="166" stroke="var(--text-secondary)" stroke-width="1.4" stroke-dasharray="4 3"/>
+        <!-- Face avant -->
+        <rect x="88" y="84" width="124" height="124" fill="rgba(56,189,248,0.08)" stroke="currentColor" stroke-width="2.2"/>
+        <!-- Diagonale de contact sur la face avant -->
+        <line x1="88" y1="208" x2="212" y2="84" stroke="#f59e0b" stroke-width="2.6"/>
+        <text x="164" y="166" fill="#f59e0b" font-size="11.5" font-weight="800">a√2 = 4R</text>
+        <!-- Parametre a -->
+        <text x="150" y="224" text-anchor="middle" fill="currentColor" font-size="12" font-weight="800">Paramètre de maille a</text>
+        <!-- 8 atomes aux sommets (bleus) -->
+        <circle cx="88" cy="84" r="8" fill="#38bdf8" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="212" cy="84" r="8" fill="#38bdf8" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="88" cy="208" r="8" fill="#38bdf8" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="212" cy="208" r="8" fill="#38bdf8" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="132" cy="42" r="7" fill="#38bdf8" opacity="0.75"/>
+        <circle cx="256" cy="42" r="7" fill="#38bdf8" opacity="0.75"/>
+        <circle cx="132" cy="166" r="7" fill="#38bdf8" opacity="0.55"/>
+        <circle cx="256" cy="166" r="7" fill="#38bdf8" opacity="0.75"/>
+        <!-- 6 atomes au centre des faces (verts / orange) -->
+        <circle cx="150" cy="146" r="9" fill="#22c55e" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="194" cy="104" r="7" fill="#22c55e" opacity="0.6"/>
+        <circle cx="172" cy="63" r="7.5" fill="#22c55e" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="172" cy="187" r="7.5" fill="#22c55e" opacity="0.7"/>
+        <circle cx="110" cy="125" r="7.5" fill="#22c55e" opacity="0.75"/>
+        <circle cx="234" cy="125" r="7.5" fill="#22c55e" stroke="currentColor" stroke-width="1.2"/>
+        <!-- Encadre proprietes CFC -->
+        <rect x="294" y="28" width="246" height="178" rx="10" fill="rgba(34,197,94,0.10)" stroke="rgba(34,197,94,0.45)" stroke-width="1.6"/>
+        <text x="417" y="54" text-anchor="middle" fill="#22c55e" font-size="13" font-weight="800">Maille CFC (Cu, Al, Ag, Au)</text>
+        <text x="417" y="80" text-anchor="middle" fill="currentColor" font-size="12" font-weight="700">Z = 8×(1/8) + 6×(1/2) = 4</text>
+        <text x="417" y="106" text-anchor="middle" fill="#f59e0b" font-size="12" font-weight="800">Contact : a√2 = 4R</text>
+        <text x="417" y="132" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="800">Compacité C = π√2 / 6 ≈ 0,74</text>
+        <text x="417" y="158" text-anchor="middle" fill="currentColor" font-size="11.5">Coordinence = 12 (compact)</text>
+        <text x="417" y="182" text-anchor="middle" fill="var(--text-secondary)" font-size="11">Masse volumique : ρ = Z·M / (N_A · a³)</text>
+      `)
     }
   };
 
